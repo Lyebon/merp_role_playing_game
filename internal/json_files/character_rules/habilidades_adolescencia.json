@@ -1,0 +1,471 @@
+{
+  "razas": {
+    "enano": {
+      "habilidades": {
+        "sin_armadura": 1,
+        "cuero_endurecido": 1,
+        "cota_de_malla": 3,
+        "contundentes": 4,
+        "arrojadizas": 1,
+        "trepar": 1,
+        "abrir_cerraduras": 1,
+        "desactivar_trampas": 1,
+        "desarrollo_fisico": 3,
+        "percepcion": 2
+      },
+      "prob_lista_sortilegios": 3,
+      "grados_adicionales_idiomas": 4,
+      "puntos_historial": 4
+    },
+    "umli": {
+      "habilidades": {
+        "sin_armadura": 1,
+        "cuero": 3,
+        "cuero_endurecido": 3,
+        "contundentes": 3,
+        "a_2_manos": 1,
+        "arrojadizas": 1,
+        "nadar": 1,
+        "acechar_esconder": 1,
+        "desarrollo_fisico": 2,
+        "percepcion": 1
+      },
+      "prob_lista_sortilegios": 5,
+      "grados_adicionales_idiomas": 3,
+      "puntos_historial": 4
+    },
+    "elfo_noldor": {
+      "habilidades": {
+        "sin_armadura": 1,
+        "de_filo": 1,
+        "proyectiles": 1,
+        "montar": 1,
+        "nadar": 2,
+        "acechar_esconder": 2,
+        "leer_runas": 2,
+        "usar_objetos": 1,
+        "desarrollo_fisico": 1,
+        "percepcion": 3
+      },
+      "prob_lista_sortilegios": 40,
+      "grados_adicionales_idiomas": 10,
+      "puntos_historial": 2
+    },
+    "elfo_sindar": {
+      "habilidades": {
+        "sin_armadura": 1,
+        "de_filo": 1,
+        "proyectiles": 2,
+        "trepar": 1,
+        "montar": 1,
+        "nadar": 2,
+        "acechar_esconder": 3,
+        "leer_runas": 1,
+        "usar_objetos": 1,
+        "desarrollo_fisico": 1,
+        "percepcion": 3
+      },
+      "prob_lista_sortilegios": 30,
+      "grados_adicionales_idiomas": 8,
+      "puntos_historial": 3
+    },
+    "elfo_silvano": {
+      "habilidades": {
+        "sin_armadura": 1,
+        "de_filo": 1,
+        "proyectiles": 3,
+        "trepar": 2,
+        "montar": 1,
+        "nadar": 3,
+        "acechar_esconder": 4,
+        "leer_runas": 1,
+        "desarrollo_fisico": 1,
+        "percepcion": 3
+      },
+      "prob_lista_sortilegios": 20,
+      "grados_adicionales_idiomas": 6,
+      "puntos_historial": 4
+    },
+    "medio_elfo": {
+      "habilidades": {
+        "sin_armadura": 1,
+        "cuero_endurecido": 1,
+        "cota_de_malla": 1,
+        "de_filo": 1,
+        "proyectiles": 2,
+        "trepar": 1,
+        "montar": 1,
+        "nadar": 1,
+        "acechar_esconder": 2,
+        "leer_runas": 1,
+        "desarrollo_fisico": 1,
+        "percepcion": 1
+      },
+      "prob_lista_sortilegios": 10,
+      "grados_adicionales_idiomas": 4,
+      "puntos_historial": 3
+    },
+    "hobbit": {
+      "habilidades": {
+        "sin_armadura": 1,
+        "arrojadizas": 2,
+        "proyectiles": 2,
+        "trepar": 2,
+        "acechar_esconder": 5,
+        "abrir_cerraduras": 1,
+        "desactivar_trampas": 1,
+        "desarrollo_fisico": 2,
+        "percepcion": 4
+      },
+      "prob_lista_sortilegios": 0,
+      "grados_adicionales_idiomas": 3,
+      "puntos_historial": 5
+    },
+    "beornida": {
+      "habilidades": {
+        "sin_armadura": 1,
+        "a_2_manos": 1,
+        "arrojadizas": 1,
+        "armas_de_asta": 2,
+        "trepar": 2,
+        "nadar": 2,
+        "acechar_esconder": 4,
+        "desarrollo_fisico": 3,
+        "percepcion": 1
+      },
+      "prob_lista_sortilegios": 3,
+      "grados_adicionales_idiomas": 3,
+      "puntos_historial": 5
+    },
+    "numenoreano_negro": {
+      "habilidades": {
+        "sin_armadura": 1,
+        "cota_de_malla": 2,
+        "de_filo": 1,
+        "arrojadizas": 1,
+        "proyectiles": 1,
+        "montar": 1,
+        "nadar": 3,
+        "leer_runas": 1,
+        "usar_objetos": 1,
+        "desarrollo_fisico": 2
+      },
+      "prob_lista_sortilegios": 10,
+      "grados_adicionales_idiomas": 6,
+      "puntos_historial": 3
+    },
+    "corsario": {
+      "habilidades": {
+        "sin_armadura": 1,
+        "cuero_endurecido": 2,
+        "de_filo": 2,
+        "arrojadizas": 1,
+        "proyectiles": 1,
+        "nadar": 5,
+        "desarrollo_fisico": 2
+      },
+      "prob_lista_sortilegios": 5,
+      "grados_adicionales_idiomas": 5,
+      "puntos_historial": 5
+    },
+    "dorwinadan": {
+      "habilidades": {
+        "sin_armadura": 1,
+        "cuero_endurecido": 1,
+        "contundentes": 1,
+        "arrojadizas": 1,
+        "proyectiles": 1,
+        "armas_de_asta": 1,
+        "montar": 2,
+        "nadar": 1,
+        "desarrollo_fisico": 1
+      },
+      "prob_lista_sortilegios": 10,
+      "grados_adicionales_idiomas": 5,
+      "puntos_historial": 5
+    },
+    "dunadan": {
+      "habilidades": {
+        "sin_armadura": 1,
+        "cuero_endurecido": 1,
+        "cota_de_malla": 2,
+        "de_filo": 2,
+        "a_2_manos": 1,
+        "proyectiles": 1,
+        "armas_de_asta": 1,
+        "montar": 1,
+        "nadar": 1,
+        "leer_runas": 1,
+        "usar_objetos": 1,
+        "desarrollo_fisico": 3
+      },
+      "prob_lista_sortilegios": 10,
+      "grados_adicionales_idiomas": 6,
+      "puntos_historial": 3
+    },
+    "dunlendino": {
+      "habilidades": {
+        "sin_armadura": 1,
+        "cuero_endurecido": 1,
+        "contundentes": 1,
+        "arrojadizas": 2,
+        "proyectiles": 1,
+        "armas_de_asta": 2,
+        "trepar": 5,
+        "nadar": 1,
+        "acechar_esconder": 2,
+        "desarrollo_fisico": 3,
+        "percepcion": 1
+      },
+      "prob_lista_sortilegios": 2,
+      "grados_adicionales_idiomas": 2,
+      "puntos_historial": 4
+    },
+    "hombre_del_este": {
+      "habilidades": {
+        "sin_armadura": 1,
+        "de_filo": 1,
+        "arrojadizas": 1,
+        "proyectiles": 2,
+        "armas_de_asta": 2,
+        "montar": 5,
+        "desarrollo_fisico": 2,
+        "percepcion": 1
+      },
+      "prob_lista_sortilegios": 2,
+      "grados_adicionales_idiomas": 2,
+      "puntos_historial": 4
+    },
+    "haradan": {
+      "habilidades": {
+        "sin_armadura": 1,
+        "cuero": 1,
+        "de_filo": 1,
+        "arrojadizas": 1,
+        "armas_de_asta": 2,
+        "montar": 7,
+        "desarrollo_fisico": 2,
+        "percepcion": 1
+      },
+      "prob_lista_sortilegios": 2,
+      "grados_adicionales_idiomas": 3,
+      "puntos_historial": 5
+    },
+    "lossadan": {
+      "habilidades": {
+        "sin_armadura": 1,
+        "cuero": 3,
+        "arrojadizas": 3,
+        "armas_de_asta": 2,
+        "nadar": 2,
+        "acechar_esconder": 4,
+        "desarrollo_fisico": 3,
+        "percepcion": 1
+      },
+      "prob_lista_sortilegios": 5,
+      "grados_adicionales_idiomas": 1,
+      "puntos_historial": 4
+    },
+    "rohir": {
+      "habilidades": {
+        "sin_armadura": 1,
+        "cuero_endurecido": 1,
+        "cota_de_malla": 2,
+        "de_filo": 2,
+        "proyectiles": 1,
+        "armas_de_asta": 1,
+        "montar": 8,
+        "nadar": 1,
+        "desarrollo_fisico": 2,
+        "percepcion": 1
+      },
+      "prob_lista_sortilegios": 3,
+      "grados_adicionales_idiomas": 4,
+      "puntos_historial": 5
+    },
+    "campesino": {
+      "habilidades": {
+        "sin_armadura": 1,
+        "cuero": 1,
+        "cuero_endurecido": 1,
+        "cota_de_malla": 1,
+        "de_filo": 1,
+        "arrojadizas": 1,
+        "proyectiles": 1,
+        "armas_de_asta": 1,
+        "montar": 1,
+        "nadar": 1,
+        "acechar_esconder": 1,
+        "desarrollo_fisico": 2,
+        "percepcion": 1
+      },
+      "prob_lista_sortilegios": 3,
+      "grados_adicionales_idiomas": 4,
+      "puntos_historial": 5
+    },
+    "burgues": {
+      "habilidades": {
+        "sin_armadura": 1,
+        "de_filo": 1,
+        "proyectiles": 1,
+        "nadar": 1,
+        "leer_runas": 1,
+        "usar_objetos": 1,
+        "desarrollo_fisico": 1,
+        "percepcion": 1
+      },
+      "prob_lista_sortilegios": 15,
+      "grados_adicionales_idiomas": 5,
+      "puntos_historial": 5
+    },
+    "variag": {
+      "habilidades": {
+        "sin_armadura": 1,
+        "cuero": 1,
+        "de_filo": 2,
+        "arrojadizas": 1,
+        "proyectiles": 1,
+        "armas_de_asta": 1,
+        "montar": 4,
+        "acechar_esconder": 1,
+        "desarrollo_fisico": 2,
+        "percepcion": 1
+      },
+      "prob_lista_sortilegios": 5,
+      "grados_adicionales_idiomas": 3,
+      "puntos_historial": 4
+    },
+    "hombre_de_los_bosques": {
+      "habilidades": {
+        "sin_armadura": 1,
+        "cuero": 1,
+        "de_filo": 1,
+        "arrojadizas": 1,
+        "proyectiles": 1,
+        "armas_de_asta": 1,
+        "trepar": 3,
+        "nadar": 1,
+        "acechar_esconder": 4,
+        "desarrollo_fisico": 2,
+        "percepcion": 1
+      },
+      "prob_lista_sortilegios": 3,
+      "grados_adicionales_idiomas": 2,
+      "puntos_historial": 5
+    },
+    "wose": {
+      "habilidades": {
+        "sin_armadura": 1,
+        "cuero": 3,
+        "de_filo": 2,
+        "arrojadizas": 4,
+        "armas_de_asta": 1,
+        "trepar": 3,
+        "nadar": 2,
+        "emboscar": 2,
+        "acechar_esconder": 4,
+        "desarrollo_fisico": 3,
+        "percepcion": 1
+      },
+      "prob_lista_sortilegios": 5,
+      "grados_adicionales_idiomas": 2,
+      "puntos_historial": 5
+    },
+    "orco": {
+      "habilidades": {
+        "sin_armadura": 1,
+        "cuero": 1,
+        "cuero_endurecido": 3,
+        "cota_de_malla": 2,
+        "contundentes": 3,
+        "arrojadizas": 1,
+        "armas_de_asta": 1,
+        "trepar": 1,
+        "emboscar": 1,
+        "desarrollo_fisico": 2
+      },
+      "prob_lista_sortilegios": 0,
+      "grados_adicionales_idiomas": 2,
+      "puntos_historial": 2
+    },
+    "uruk_hai": {
+      "habilidades": {
+        "sin_armadura": 1,
+        "cuero": 1,
+        "cuero_endurecido": 3,
+        "cota_de_malla": 3,
+        "de_filo": 4,
+        "contundentes": 1,
+        "a_2_manos": 1,
+        "arrojadizas": 1,
+        "proyectiles": 1,
+        "armas_de_asta": 1,
+        "trepar": 1,
+        "montar": 1,
+        "emboscar": 1,
+        "desarrollo_fisico": 3,
+        "percepcion": 1
+      },
+      "prob_lista_sortilegios": 0,
+      "grados_adicionales_idiomas": 2,
+      "puntos_historial": 2
+    },
+    "medio_orco": {
+      "habilidades": {
+        "sin_armadura": 1,
+        "cuero": 1,
+        "cuero_endurecido": 3,
+        "cota_de_malla": 1,
+        "contundentes": 3,
+        "arrojadizas": 1,
+        "proyectiles": 1,
+        "trepar": 1,
+        "emboscar": 1,
+        "desarrollo_fisico": 2
+      },
+      "prob_lista_sortilegios": 0,
+      "grados_adicionales_idiomas": 2,
+      "puntos_historial": 3
+    },
+    "troll": {
+      "habilidades": {
+        "sin_armadura": 1,
+        "a_2_manos": 3,
+        "arrojadizas": 1,
+        "trepar": 1,
+        "desarrollo_fisico": 5
+      },
+      "prob_lista_sortilegios": 0,
+      "grados_adicionales_idiomas": 2,
+      "puntos_historial": 1
+    },
+    "olog_hai": {
+      "habilidades": {
+        "sin_armadura": 1,
+        "a_2_manos": 5,
+        "arrojadizas": 2,
+        "trepar": 1,
+        "desarrollo_fisico": 5,
+        "percepcion": 1
+      },
+      "prob_lista_sortilegios": 0,
+      "grados_adicionales_idiomas": 2,
+      "puntos_historial": 1
+    },
+    "medio_troll": {
+      "habilidades": {
+        "sin_armadura": 1,
+        "cuero": 1,
+        "cuero_endurecido": 2,
+        "cota_de_malla": 3,
+        "a_2_manos": 4,
+        "arrojadizas": 2,
+        "trepar": 1,
+        "desarrollo_fisico": 4
+      },
+      "prob_lista_sortilegios": 0,
+      "grados_adicionales_idiomas": 2,
+      "puntos_historial": 2
+    }
+  }
+}

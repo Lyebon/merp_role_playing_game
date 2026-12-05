@@ -1,0 +1,167 @@
+{
+  "tabla": "BT-6",
+  "descripcion": "Profesiones: característica principal, dominio y bonificaciones por nivel",
+  "nota_dominio": "elige_dominio=true: la profesión puede escoger uno de los dos Dominios (marcado con * en la tabla).",
+  "profesiones": {
+    "guerrero": {
+      "nombre": "Guerrero",
+      "caracteristica_principal": "fue",
+      "dominios": [
+        "esencia",
+        "canalizacion"
+      ],
+      "elige_dominio": true,
+      "bonificaciones_por_nivel": [
+        {
+          "bono": 1,
+          "aplica_a": [
+            "habilidades_generales"
+          ]
+        },
+        {
+          "bono": 2,
+          "aplica_a": [
+            "desarrollo_fisico"
+          ]
+        },
+        {
+          "bono": 3,
+          "aplica_a": [
+            "habilidades_armas"
+          ]
+        }
+      ],
+      "texto_original": "(+1) Habilidades generales; (+2) Desarrollo físico; (+3) Habilidades en el manejo de armas."
+    },
+    "explorador": {
+      "nombre": "Explorador",
+      "caracteristica_principal": "agi",
+      "dominios": [
+        "esencia",
+        "canalizacion"
+      ],
+      "elige_dominio": true,
+      "bonificaciones_por_nivel": [
+        {
+          "bono": 1,
+          "aplica_a": [
+            "habilidades_armas",
+            "habilidades_generales"
+          ]
+        },
+        {
+          "bono": 2,
+          "aplica_a": [
+            "habilidades_subterfugio"
+          ]
+        },
+        {
+          "bono": 3,
+          "aplica_a": [
+            "percepcion"
+          ]
+        }
+      ],
+      "texto_original": "(+1) Habilidades en el manejo de armas, habilidades generales; (+2) Habilidades de subterfugio; (+3) Percepción."
+    },
+    "mago": {
+      "nombre": "Mago",
+      "caracteristica_principal": "int",
+      "dominios": [
+        "esencia"
+      ],
+      "elige_dominio": false,
+      "bonificaciones_por_nivel": [
+        {
+          "bono": 2,
+          "aplica_a": [
+            "leer_runas",
+            "usar_objetos",
+            "sortilegios_base"
+          ]
+        },
+        {
+          "bono": 3,
+          "aplica_a": [
+            "sortilegios_dirigidos"
+          ]
+        }
+      ],
+      "texto_original": "(+2) Leer runas, usar objetos, sortilegios de base; (+3) Sortilegios dirigidos."
+    },
+    "animista": {
+      "nombre": "Animista",
+      "caracteristica_principal": "intu",
+      "dominios": [
+        "canalizacion"
+      ],
+      "elige_dominio": false,
+      "bonificaciones_por_nivel": [
+        {
+          "bono": 1,
+          "aplica_a": [
+            "leer_runas",
+            "usar_objetos",
+            "habilidades_generales",
+            "percepcion"
+          ]
+        },
+        {
+          "bono": 2,
+          "aplica_a": [
+            "sortilegios_dirigidos",
+            "sortilegios_base"
+          ]
+        }
+      ],
+      "texto_original": "(+1) Leer runas, usar objetos, habilidades generales, percepción; (+2) Sortilegios dirigidos, sortilegios de base [texto cortado en el borde del escaneo]"
+    },
+    "montaraz": {
+      "nombre": "Montaraz",
+      "caracteristica_principal": "con",
+      "dominios": [
+        "canalizacion"
+      ],
+      "elige_dominio": false,
+      "bonificaciones_por_nivel": [
+        {
+          "bono": 2,
+          "aplica_a": [
+            "habilidades_armas",
+            "percepcion",
+            "acechar_esconder"
+          ]
+        },
+        {
+          "bono": 3,
+          "aplica_a": [
+            "habilidades_generales"
+          ]
+        }
+      ],
+      "texto_original": "(+2) Habilidades en el manejo de armas, percepción, acechar/esconderse; (+3) Habilidades generales"
+    },
+    "bardo": {
+      "nombre": "Bardo",
+      "caracteristica_principal": "pre",
+      "dominios": [
+        "esencia"
+      ],
+      "elige_dominio": false,
+      "bonificaciones_por_nivel": [
+        {
+          "bono": 1,
+          "aplica_a": [
+            "habilidades_armas",
+            "habilidades_generales",
+            "habilidades_subterfugio",
+            "habilidades_magicas",
+            "sortilegios_base",
+            "percepcion"
+          ]
+        }
+      ],
+      "texto_original": "(+1) Habilidades en el manejo de armas, habilidades generales, habilidades de subterfugio, habilidades mágicas, sortilegios de base, percepción."
+    }
+  }
+}

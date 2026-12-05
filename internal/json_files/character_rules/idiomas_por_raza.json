@@ -1,0 +1,137 @@
+{
+  "razas": {
+    "corsario": {
+      "adunaico": 5,
+      "oestron": 5,
+      "haradaico": 4
+    },
+    "dunadan": {
+      "adunaico": 4,
+      "oestron": 5,
+      "sindarin": 4,
+      "quenya": 1
+    },
+    "elfo_noldor": {
+      "quenya": 5,
+      "oestron": 5,
+      "sindarin": 5,
+      "adunaico": 3
+    },
+    "numenoreano_negro": {
+      "adunaico": 5,
+      "haradaico": 5,
+      "oestron": 5
+    },
+    "haradan": {
+      "haradaico": 5,
+      "oestron": 5,
+      "apysaico": 4
+    },
+    "beornida": {
+      "atliduk": 5,
+      "waildyth": 5,
+      "nahaiduk": 5,
+      "oestron": 5
+    },
+    "medio_orco": {
+      "oestron": 5,
+      "orco": 3,
+      "lengua_negra": 2
+    },
+    "medio_troll": {
+      "lengua_negra": 5,
+      "oestron": 3
+    },
+    "olog_hai": {
+      "lengua_negra": 5,
+      "oestron": 3
+    },
+    "uruk_hai": {
+      "lengua_negra": 5,
+      "oestron": 4,
+      "orco": 4
+    },
+    "dunlendino": {
+      "dunael": 5,
+      "oestron": 4
+    },
+    "rohir": {
+      "rohirrico": 5,
+      "oestron": 5,
+      "dunael": 1
+    },
+    "wose": {
+      "pukael": 5,
+      "dunael": 2,
+      "oestron": 2
+    },
+    "variag": {
+      "varadja": 5,
+      "haradaico": 3,
+      "oestron": 2
+    },
+    "enano": {
+      "khuzdul": 5,
+      "oestron": 5,
+      "sindarin": 3
+    },
+    "umli": {
+      "umitico": 5,
+      "labba": 2,
+      "oestron": 2,
+      "khuzdul": 1
+    },
+    "hobbit": {
+      "kuduk": 5,
+      "oestron": 5
+    },
+    "lossadan": {
+      "labba": 5,
+      "oestron": 2,
+      "sindarin": 2
+    },
+    "dorwinadan": {
+      "logathig": 5,
+      "oestron": 5
+    },
+    "hombre_del_este": {
+      "logathig": 5,
+      "oestron": 2
+    },
+    "hombre_de_los_bosques": {
+      "nahaiduk": 5,
+      "oestron": 2,
+      "sindarin": 2
+    },
+    "orco": {
+      "orco": 5,
+      "oestron": 3
+    },
+    "burgues": {
+      "oestron": 5
+    },
+    "campesino": {
+      "oestron": 5
+    },
+    "elfo_silvano": {
+      "silvano": 5,
+      "sindarin": 5,
+      "oestron": 4,
+      "quenya": 2
+    },
+    "elfo_sindar": {
+      "sindarin": 5,
+      "oestron": 5,
+      "silvano": 4,
+      "quenya": 3
+    },
+    "medio_elfo": {
+      "oestron": 5,
+      "sindarin": 5,
+      "quenya": 3
+    },
+    "troll": {
+      "oestron": 4
+    }
+  }
+}

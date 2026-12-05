@@ -1,0 +1,301 @@
+{
+  "grados_habilidades_no_profesionales": {
+    "regla": "elegir una",
+    "opciones": [
+      {
+        "habilidad": "primaria",
+        "grados": 2
+      },
+      {
+        "habilidad": "secundaria",
+        "grados": 5
+      }
+    ]
+  },
+  "incremento_caracteristicas": {
+    "regla": "elegir una",
+    "opciones": [
+      {
+        "caracteristicas": 1,
+        "incremento_cada_una": 2
+      },
+      {
+        "caracteristicas": 3,
+        "incremento_cada_una": 1
+      }
+    ]
+  },
+  "idiomas": {
+    "idiomas_nuevos": 1,
+    "grado_maximo": 5
+  },
+  "capacidades_especiales": {
+    "dado": "d100",
+    "rangos": [
+      {
+        "min": 1,
+        "max": 50,
+        "id": "bonif_habilidad_primaria",
+        "descripcion": "Bonificación especial de +5 a una habilidad primaria cualquiera.",
+        "efecto": {
+          "bonificacion": 5,
+          "aplica_a": "habilidad_primaria"
+        }
+      },
+      {
+        "min": 51,
+        "max": 55,
+        "id": "bonif_habilidad_secundaria",
+        "descripcion": "Bonificación especial de +15 a una habilidad secundaria.",
+        "efecto": {
+          "bonificacion": 15,
+          "aplica_a": "habilidad_secundaria"
+        }
+      },
+      {
+        "min": 56,
+        "max": 60,
+        "id": "empatia_animal",
+        "descripcion": "Empatía con una especie animal: se comienza con una mascota o leal acompañante de esa especie (halcón, azor, comadreja, gato, perro, caballo, etc.). Cualquier maniobra con o sobre un animal de esa especie recibe una bonificación especial de +25.",
+        "efecto": {
+          "bonificacion": 25,
+          "aplica_a": "maniobras_con_animal",
+          "incluye_companero": true
+        }
+      },
+      {
+        "min": 61,
+        "max": 65,
+        "id": "infravision",
+        "descripcion": "Infravisión: ver fuentes de calor en la oscuridad, hasta 30 metros (alternativamente, mejorar otro sentido de manera parecida).",
+        "efecto": {
+          "alcance_metros": 30
+        }
+      },
+      {
+        "min": 66,
+        "max": 70,
+        "id": "resistencia",
+        "descripcion": "Bonificación especial de +10 a las tiradas de resistencia contra algún tipo de adversidad, normalmente sortilegios de Esencia, de Canalización, venenos o enfermedades.",
+        "efecto": {
+          "bonificacion": 10,
+          "aplica_a": "tirada_resistencia"
+        }
+      },
+      {
+        "min": 71,
+        "max": 75,
+        "id": "eficacia_sortilegios",
+        "descripcion": "Se comienza con una lista de sortilegios extra (solo se puede obtener una vez). El tipo de sortilegios sigue limitado por profesión y raza.",
+        "efecto": {
+          "listas_extra": 1,
+          "unica_vez": true
+        }
+      },
+      {
+        "min": 76,
+        "max": 80,
+        "id": "aptitud_maniobras_movimiento",
+        "descripcion": "Bonificación especial de +10 a todas las maniobras de movimiento.",
+        "efecto": {
+          "bonificacion": 10,
+          "aplica_a": "maniobras_movimiento"
+        }
+      },
+      {
+        "min": 81,
+        "max": 85,
+        "id": "muy_observador",
+        "descripcion": "Bonificación especial de +10 a la percepción y rastrear.",
+        "efecto": {
+          "bonificacion": 10,
+          "aplica_a": [
+            "percepcion",
+            "rastrear"
+          ]
+        }
+      },
+      {
+        "min": 86,
+        "max": 90,
+        "id": "reflejos_rapidos",
+        "descripcion": "+5 a las BD y +5 a todas las BO.",
+        "efecto": {
+          "bd": 5,
+          "bo": 5
+        }
+      },
+      {
+        "min": 91,
+        "max": 95,
+        "id": "carismatico",
+        "descripcion": "+10 al liderazgo e influencia.",
+        "efecto": {
+          "bonificacion": 10,
+          "aplica_a": [
+            "liderazgo",
+            "influencia"
+          ]
+        }
+      },
+      {
+        "min": 96,
+        "max": 100,
+        "id": "resistencia_dolor",
+        "descripcion": "+3 a cada tirada de D10 para puntos de vida debidos al desarrollo físico como habilidad.",
+        "efecto": {
+          "bonificacion_por_tirada_d10": 3,
+          "aplica_a": "puntos_vida_desarrollo_fisico"
+        }
+      }
+    ]
+  },
+  "objetos_especiales": {
+    "dado": "d100",
+    "rangos": [
+      {
+        "min": 1,
+        "max": 60,
+        "id": "objeto_bonif_10_o_un_sortilegio",
+        "descripcion": "Objeto mágico con bonificación de +10 (a cualquier habilidad con la que se use el objeto; el jugador escoge el tipo de objeto) O un objeto que añade un sortilegio (un sortilegio adicional por día sin gastar puntos de poder; se recomienda longitud mínima de 1 metro y portado en la mano).",
+        "efecto": {
+          "opciones": [
+            {
+              "tipo": "objeto_bonificacion",
+              "bonificacion": 10
+            },
+            {
+              "tipo": "objeto_sortilegio_adicional",
+              "sortilegios_por_dia": 1
+            }
+          ]
+        }
+      },
+      {
+        "min": 61,
+        "max": 89,
+        "id": "objeto_sortilegios_diarios",
+        "descripcion": "Objeto con sortilegios diarios: permite realizar un sortilegio cierto número de veces al día sin gastar puntos de poder. El jugador elige cualquier sortilegio de nivel 4 o menor y el tipo de objeto (si el DJ lo estima apropiado), o lo acuerda con el DJ.",
+        "efecto": {
+          "usos_por_dia_segun_nivel_sortilegio": {
+            "1": 4,
+            "2": 3,
+            "3": 2,
+            "4": 1
+          }
+        }
+      },
+      {
+        "min": 90,
+        "max": 100,
+        "id": "objeto_bonif_15_o_dos_sortilegios",
+        "descripcion": "Objeto mágico de +15 (como arriba) O un objeto que añade 2 sortilegios (como arriba).",
+        "efecto": {
+          "opciones": [
+            {
+              "tipo": "objeto_bonificacion",
+              "bonificacion": 15
+            },
+            {
+              "tipo": "objeto_sortilegio_adicional",
+              "sortilegios_por_dia": 2
+            }
+          ]
+        }
+      }
+    ],
+    "nota": "Si se hacen varias tiradas o elecciones de esta tabla, se sugiere dejar al jugador reunir todas las capacidades en un objeto o distribuirlas entre varios. Las bonificaciones positivas por objeto y por sortilegios adicionales por día deberían ser acumulativas (hasta un máximo de +30) si se centran en un único objeto.",
+    "acumulable_maximo": 30
+  },
+  "opcion_monetaria": {
+    "dado": "d100",
+    "moneda": "mo (monedas de oro)",
+    "rangos": [
+      {
+        "min": 1,
+        "max": 2,
+        "monedas_oro": 1
+      },
+      {
+        "min": 3,
+        "max": 5,
+        "monedas_oro": 2
+      },
+      {
+        "min": 6,
+        "max": 15,
+        "monedas_oro": 5
+      },
+      {
+        "min": 16,
+        "max": 25,
+        "monedas_oro": 10
+      },
+      {
+        "min": 26,
+        "max": 35,
+        "monedas_oro": 15
+      },
+      {
+        "min": 36,
+        "max": 45,
+        "monedas_oro": 20
+      },
+      {
+        "min": 46,
+        "max": 55,
+        "monedas_oro": 30
+      },
+      {
+        "min": 56,
+        "max": 65,
+        "monedas_oro": 35
+      },
+      {
+        "min": 66,
+        "max": 70,
+        "monedas_oro": 40
+      },
+      {
+        "min": 71,
+        "max": 75,
+        "monedas_oro": 50
+      },
+      {
+        "min": 76,
+        "max": 80,
+        "monedas_oro": 60
+      },
+      {
+        "min": 81,
+        "max": 85,
+        "monedas_oro": 70
+      },
+      {
+        "min": 86,
+        "max": 90,
+        "monedas_oro": 80
+      },
+      {
+        "min": 91,
+        "max": 94,
+        "monedas_oro": 100
+      },
+      {
+        "min": 95,
+        "max": 97,
+        "monedas_oro": 125
+      },
+      {
+        "min": 98,
+        "max": 99,
+        "monedas_oro": 150
+      },
+      {
+        "min": 100,
+        "max": 100,
+        "monedas_oro": 200
+      }
+    ]
+  }
+}
