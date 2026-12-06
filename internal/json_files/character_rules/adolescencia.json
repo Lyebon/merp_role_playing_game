@@ -1,5 +1,4 @@
 {
-  "razas": {
     "enano": {
       "habilidades": {
         "sin_armadura": 1,
@@ -468,4 +467,3 @@
       "puntos_historial": 2
     }
   }
-}

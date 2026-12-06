@@ -1,0 +1,52 @@
+{
+    "guerrero": {
+      "movimiento_maniobra": 3,
+      "habilidades_armas": 5,
+      "habilidades_generales": 2,
+      "habilidades_subterfugio": 2,
+      "desarrollo_fisico": 3
+    },
+    "mago": {
+      "habilidades_generales": 2,
+      "habilidades_magicas": 5,
+      "desarrollo_fisico": 1,
+      "idiomas": 2,
+      "listas_sortilegio": 5
+    },
+    "animista": {
+      "movimiento_maniobra": 1,
+      "habilidades_armas": 1,
+      "habilidades_generales": 2,
+      "habilidades_subterfugio": 1,
+      "habilidades_magicas": 2,
+      "desarrollo_fisico": 1,
+      "idiomas": 2,
+      "listas_sortilegio": 5
+    },
+    "explorador": {
+      "movimiento_maniobra": 1,
+      "habilidades_armas": 3,
+      "habilidades_generales": 3,
+      "habilidades_subterfugio": 5,
+      "desarrollo_fisico": 2,
+      "idiomas": 1
+    },
+    "montaraz": {
+      "movimiento_maniobra": 2,
+      "habilidades_armas": 3,
+      "habilidades_generales": 4,
+      "habilidades_subterfugio": 2,
+      "desarrollo_fisico": 2,
+      "idiomas": 1,
+      "listas_sortilegio": 1
+    },
+    "bardo": {
+      "habilidades_armas": 2,
+      "habilidades_generales": 2,
+      "habilidades_subterfugio": 2,
+      "habilidades_magicas": 3,
+      "desarrollo_fisico": 1,
+      "idiomas": 3,
+      "listas_sortilegio": 2
+    }
+  }

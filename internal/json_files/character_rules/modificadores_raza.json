@@ -1,5 +1,4 @@
 {
-  "razas": {
     "hobbit": {
       "caracteristicas": {
         "fue": -20,
@@ -257,4 +256,3 @@
       }
     }
   }
-}

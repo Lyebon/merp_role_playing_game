@@ -7,6 +7,7 @@ type Characteristics struct {
 }
 
 type Habilities struct {
+	HabCategory       string
 	HabName           string
 	HabCharacteristic string
 	HabPoints         int

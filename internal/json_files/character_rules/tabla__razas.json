@@ -1,0 +1,121 @@
+{
+  "tirada_raza": [
+      {
+        "min": 1,
+        "max": 3,
+        "raza": "hobbit"
+      },
+      {
+        "min": 4,
+        "max": 8,
+        "raza": "umli"
+      },
+      {
+        "min": 9,
+        "max": 21,
+        "raza": "enano"
+      },
+      {
+        "min": 22,
+        "max": 25,
+        "raza": "wose"
+      },
+      {
+        "min": 26,
+        "max": 75,
+        "raza": "humano"
+      },
+      {
+        "min": 76,
+        "max": 78,
+        "raza": "medio_elfo"
+      },
+      {
+        "min": 79,
+        "max": 91,
+        "raza": "elfo_silvano"
+      },
+      {
+        "min": 92,
+        "max": 97,
+        "raza": "elfo_sindar"
+      },
+      {
+        "min": 98,
+        "max": 100,
+        "raza": "elfo_noldor"
+      }
+    ],
+  "tirada_cultura_humana": [
+      {
+        "min": 1,
+        "max": 5,
+        "cultura": "dunadan"
+      },
+      {
+        "min": 6,
+        "max": 10,
+        "cultura": "rohir"
+      },
+      {
+        "min": 11,
+        "max": 15,
+        "cultura": "beornida"
+      },
+      {
+        "min": 16,
+        "max": 20,
+        "cultura": "hombre_de_los_bosques"
+      },
+      {
+        "min": 21,
+        "max": 25,
+        "cultura": "dorwinadan"
+      },
+      {
+        "min": 26,
+        "max": 30,
+        "cultura": "lossadan"
+      },
+      {
+        "min": 31,
+        "max": 54,
+        "cultura": "campesino"
+      },
+      {
+        "min": 55,
+        "max": 78,
+        "cultura": "burgues"
+      },
+      {
+        "min": 79,
+        "max": 83,
+        "cultura": "dunlendino"
+      },
+      {
+        "min": 84,
+        "max": 86,
+        "cultura": "hombre_del_este"
+      },
+      {
+        "min": 87,
+        "max": 89,
+        "cultura": "haradan"
+      },
+      {
+        "min": 90,
+        "max": 92,
+        "cultura": "corsario"
+      },
+      {
+        "min": 93,
+        "max": 95,
+        "cultura": "variag"
+      },
+      {
+        "min": 96,
+        "max": 100,
+        "cultura": "numenoreano_negro"
+      }
+    ]
+}

@@ -1,6 +1,6 @@
-package json_reader
+package jsonfiles
 
-type CharacteristicBonuses struct {
+type TablaDeBonificadorCar struct {
 	Rangos []struct {
 		Min          int `json:"min"`
 		Max          int `json:"max"`

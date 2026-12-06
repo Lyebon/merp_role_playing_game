@@ -1,8 +1,4 @@
 {
-  "tabla": "BT-6",
-  "descripcion": "Profesiones: característica principal, dominio y bonificaciones por nivel",
-  "nota_dominio": "elige_dominio=true: la profesión puede escoger uno de los dos Dominios (marcado con * en la tabla).",
-  "profesiones": {
     "guerrero": {
       "nombre": "Guerrero",
       "caracteristica_principal": "fue",
@@ -30,8 +26,7 @@
             "habilidades_armas"
           ]
         }
-      ],
-      "texto_original": "(+1) Habilidades generales; (+2) Desarrollo físico; (+3) Habilidades en el manejo de armas."
+      ]
     },
     "explorador": {
       "nombre": "Explorador",
@@ -61,8 +56,7 @@
             "percepcion"
           ]
         }
-      ],
-      "texto_original": "(+1) Habilidades en el manejo de armas, habilidades generales; (+2) Habilidades de subterfugio; (+3) Percepción."
+      ]
     },
     "mago": {
       "nombre": "Mago",
@@ -86,8 +80,7 @@
             "sortilegios_dirigidos"
           ]
         }
-      ],
-      "texto_original": "(+2) Leer runas, usar objetos, sortilegios de base; (+3) Sortilegios dirigidos."
+      ]
     },
     "animista": {
       "nombre": "Animista",
@@ -113,8 +106,7 @@
             "sortilegios_base"
           ]
         }
-      ],
-      "texto_original": "(+1) Leer runas, usar objetos, habilidades generales, percepción; (+2) Sortilegios dirigidos, sortilegios de base [texto cortado en el borde del escaneo]"
+      ]
     },
     "montaraz": {
       "nombre": "Montaraz",
@@ -138,8 +130,7 @@
             "habilidades_generales"
           ]
         }
-      ],
-      "texto_original": "(+2) Habilidades en el manejo de armas, percepción, acechar/esconderse; (+3) Habilidades generales"
+      ]
     },
     "bardo": {
       "nombre": "Bardo",
@@ -160,8 +151,6 @@
             "percepcion"
           ]
         }
-      ],
-      "texto_original": "(+1) Habilidades en el manejo de armas, habilidades generales, habilidades de subterfugio, habilidades mágicas, sortilegios de base, percepción."
+      ]
     }
   }
-}

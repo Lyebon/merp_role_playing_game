@@ -203,9 +203,7 @@
           ]
         }
       }
-    ],
-    "nota": "Si se hacen varias tiradas o elecciones de esta tabla, se sugiere dejar al jugador reunir todas las capacidades en un objeto o distribuirlas entre varios. Las bonificaciones positivas por objeto y por sortilegios adicionales por día deberían ser acumulativas (hasta un máximo de +30) si se centran en un único objeto.",
-    "acumulable_maximo": 30
+    ]
   },
   "opcion_monetaria": {
     "dado": "d100",
