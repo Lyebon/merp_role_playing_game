@@ -1,7 +1,6 @@
 package main
 
 import (
-	"fmt"
 	"log"
 
 	jsonfiles "github.com/lyebon/merp_role_playing_game/internal/json_files"
@@ -32,5 +31,5 @@ func main() {
 	stt := &State{
 		Rules: rule_load,
 	}
-	fmt.Printf("%v", stt.Rules.Adolescencia.Beornida.PuntosHistorial)
+
 }
