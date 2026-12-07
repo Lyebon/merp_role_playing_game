@@ -27,8 +27,8 @@ type TablaDeHistorial struct {
 			ID          string `json:"id"`
 			Descripcion string `json:"descripcion"`
 			Efecto      struct {
-				Bonificacion int    `json:"bonificacion"`
-				AplicaA      string `json:"aplica_a"`
+				Bonificacion int      `json:"bonificacion"`
+				AplicaA      []string `json:"aplica_a"`
 			} `json:"efecto"`
 		} `json:"rangos"`
 	} `json:"capacidades_especiales"`
@@ -47,6 +47,8 @@ type TablaDeHistorial struct {
 				} `json:"opciones"`
 			} `json:"efecto"`
 		} `json:"rangos"`
+		Nota             string `json:"nota"`
+		AcumulableMaximo int    `json:"acumulable_maximo"`
 	} `json:"objetos_especiales"`
 	OpcionMonetaria struct {
 		Dado   string `json:"dado"`
@@ -57,4 +59,5 @@ type TablaDeHistorial struct {
 			MonedasOro int `json:"monedas_oro"`
 		} `json:"rangos"`
 	} `json:"opcion_monetaria"`
+	NotaTexto string `json:"nota_texto"`
 }

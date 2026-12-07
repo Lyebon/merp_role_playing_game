@@ -39,7 +39,9 @@
         "descripcion": "Bonificación especial de +5 a una habilidad primaria cualquiera.",
         "efecto": {
           "bonificacion": 5,
-          "aplica_a": "habilidad_primaria"
+          "aplica_a": [
+            "habilidad_primaria"
+          ]
         }
       },
       {
@@ -49,7 +51,9 @@
         "descripcion": "Bonificación especial de +15 a una habilidad secundaria.",
         "efecto": {
           "bonificacion": 15,
-          "aplica_a": "habilidad_secundaria"
+          "aplica_a": [
+            "habilidad_secundaria"
+          ]
         }
       },
       {
@@ -59,7 +63,9 @@
         "descripcion": "Empatía con una especie animal: se comienza con una mascota o leal acompañante de esa especie (halcón, azor, comadreja, gato, perro, caballo, etc.). Cualquier maniobra con o sobre un animal de esa especie recibe una bonificación especial de +25.",
         "efecto": {
           "bonificacion": 25,
-          "aplica_a": "maniobras_con_animal",
+          "aplica_a": [
+            "maniobras_con_animal"
+          ],
           "incluye_companero": true
         }
       },
@@ -79,7 +85,9 @@
         "descripcion": "Bonificación especial de +10 a las tiradas de resistencia contra algún tipo de adversidad, normalmente sortilegios de Esencia, de Canalización, venenos o enfermedades.",
         "efecto": {
           "bonificacion": 10,
-          "aplica_a": "tirada_resistencia"
+          "aplica_a": [
+            "tirada_resistencia"
+          ]
         }
       },
       {
@@ -99,7 +107,9 @@
         "descripcion": "Bonificación especial de +10 a todas las maniobras de movimiento.",
         "efecto": {
           "bonificacion": 10,
-          "aplica_a": "maniobras_movimiento"
+          "aplica_a": [
+            "maniobras_movimiento"
+          ]
         }
       },
       {
@@ -145,7 +155,9 @@
         "descripcion": "+3 a cada tirada de D10 para puntos de vida debidos al desarrollo físico como habilidad.",
         "efecto": {
           "bonificacion_por_tirada_d10": 3,
-          "aplica_a": "puntos_vida_desarrollo_fisico"
+          "aplica_a": [
+            "puntos_vida_desarrollo_fisico"
+          ]
         }
       }
     ]
@@ -203,7 +215,9 @@
           ]
         }
       }
-    ]
+    ],
+    "nota": "Si se hacen varias tiradas o elecciones de esta tabla, se sugiere dejar al jugador reunir todas las capacidades en un objeto o distribuirlas entre varios. Las bonificaciones positivas por objeto y por sortilegios adicionales por día deberían ser acumulativas (hasta un máximo de +30) si se centran en un único objeto.",
+    "acumulable_maximo": 30
   },
   "opcion_monetaria": {
     "dado": "d100",

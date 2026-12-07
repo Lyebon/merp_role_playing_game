@@ -4,48 +4,55 @@ import (
 	jsonfiles "github.com/lyebon/merp_role_playing_game/internal/json_files"
 )
 
-func cargadorDeReglas(s *State) (*State, error) {
-	adolescencia, err := jsonfiles.Lector[jsonfiles.TablaDeAdolescencia]("character_rules/adolescencia.json")
+func cargadorDeReglas(t *TablasDeReglas) (*TablasDeReglas, error) {
+	adolescencia, err := jsonfiles.Lector[jsonfiles.TablaDeAdolescencia]("adolescencia.json")
 	if err != nil {
-		return s, err
-	}
-	bonifCaract, err := jsonfiles.Lector[jsonfiles.TablaDeBonificadorCar]("character_rules/bonificadores_caracteristicas.json")
-	if err != nil {
-		return s, err
-	}
-	historial, err := jsonfiles.Lector[jsonfiles.TablaDeHistorial]("character_rules/historial.json")
-	if err != nil {
-		return s, err
-	}
-	idiomasRaza, err := jsonfiles.Lector[jsonfiles.TablaDeIdiomasRaza]("character_rules/idiomas_raza.json")
-	if err != nil {
-		return s, err
-	}
-	bonusRaza, err := jsonfiles.Lector[jsonfiles.TablaDeBonusRaza]("character_rules/bonus_raza.json")
-	if err != nil {
-		return s, err
-	}
-	profesiones, err := jsonfiles.Lector[jsonfiles.TablaDeProfesiones]("character_rules/profesiones.json")
-	if err != nil {
-		return s, err
-	}
-	lvlUp, err := jsonfiles.Lector[jsonfiles.TablaDeDesarrolloLVL]("character_rules/desarrollo_lvl.json")
-	if err != nil {
-		return s, err
-	}
-	razas, err := jsonfiles.Lector[jsonfiles.TablaDeRazas]("character_rules/adolescencia.json")
-	if err != nil {
-		return s, err
+		return t, err
 	}
 
-	s.Rules.Adolescencia = &adolescencia
-	s.Rules.BonifCaract = &bonifCaract
-	s.Rules.Historial = &historial
-	s.Rules.IdiomasRaza = &idiomasRaza
-	s.Rules.BonusRaza = &bonusRaza
-	s.Rules.Profesiones = &profesiones
-	s.Rules.LVLUP = &lvlUp
-	s.Rules.Razas = &razas
+	bonifCaract, err := jsonfiles.Lector[jsonfiles.TablaDeBonificadorCar]("bonificador_caracteristicas.json")
+	if err != nil {
+		return t, err
+	}
 
-	return s, err
+	bonusRaza, err := jsonfiles.Lector[jsonfiles.TablaDeBonusRaza]("bonus_raza.json")
+	if err != nil {
+		return t, err
+	}
+
+	lvlUp, err := jsonfiles.Lector[jsonfiles.TablaDeDesarrolloLVL]("desarrollo_lvl.json")
+	if err != nil {
+		return t, err
+	}
+
+	historial, err := jsonfiles.Lector[jsonfiles.TablaDeHistorial]("historial.json")
+	if err != nil {
+		return t, err
+	}
+
+	idiomasRaza, err := jsonfiles.Lector[jsonfiles.TablaDeIdiomasRaza]("idiomas_raza.json")
+	if err != nil {
+		return t, err
+	}
+
+	profesiones, err := jsonfiles.Lector[jsonfiles.TablaDeProfesiones]("profesion.json")
+	if err != nil {
+		return t, err
+	}
+
+	razas, err := jsonfiles.Lector[jsonfiles.TablaDeRazas]("tabla_razas.json")
+	if err != nil {
+		return t, err
+	}
+
+	t.Adolescencia = adolescencia
+	t.BonifCaract = bonifCaract
+	t.Historial = historial
+	t.IdiomasRaza = idiomasRaza
+	t.BonusRaza = bonusRaza
+	t.Profesiones = profesiones
+	t.LVLUP = lvlUp
+	t.Razas = razas
+
+	return t, err
 }

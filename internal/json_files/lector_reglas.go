@@ -8,7 +8,7 @@ import (
 )
 
 func getRuleFilePath(file string) (string, error) {
-	home, err := os.UserHomeDir()
+	home, err := filepath.Abs("./internal/json_files/character_rules")
 	if err != nil {
 		return "", err
 	}
