@@ -1,4 +1,4 @@
-package jsonfiles
+package reglas
 
 type TablaDeHistorial struct {
 	GradosHabilidadesNoProfesionales struct {

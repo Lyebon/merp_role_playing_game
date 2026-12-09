@@ -1,4 +1,4 @@
-package character
+package personaje
 
 type Characteristics struct {
 	CharName  string

@@ -4,26 +4,16 @@ import (
 	"log"
 
 	jsonfiles "github.com/lyebon/merp_role_playing_game/internal/json_files"
+	"github.com/lyebon/merp_role_playing_game/internal/reglas"
 )
 
 type State struct {
-	Rules *TablasDeReglas
-}
-
-type TablasDeReglas struct {
-	Adolescencia jsonfiles.TablaDeAdolescencia
-	BonifCaract  jsonfiles.TablaDeBonificadorCar
-	Historial    jsonfiles.TablaDeHistorial
-	IdiomasRaza  jsonfiles.TablaDeIdiomasRaza
-	BonusRaza    jsonfiles.TablaDeBonusRaza
-	Profesiones  jsonfiles.TablaDeProfesiones
-	LVLUP        jsonfiles.TablaDeDesarrolloLVL
-	Razas        jsonfiles.TablaDeRazas
+	Rules *reglas.TablasDeReglas
 }
 
 func main() {
-	rules := TablasDeReglas{}
-	rule_load, err := cargadorDeReglas(&rules)
+	rules := reglas.TablasDeReglas{}
+	rule_load, err := jsonfiles.CargadorDeReglas(&rules)
 	if err != nil {
 		log.Fatalf("error cargando las reglas %v", err)
 	}
@@ -31,5 +21,7 @@ func main() {
 	stt := &State{
 		Rules: rule_load,
 	}
+
+	PedidoDeConstRaza(stt)
 
 }

@@ -1,4 +1,4 @@
-package character
+package personaje
 
 // A modificar para que sean mas fieles a los campos que se usan en el juego
 type Inventory struct {
