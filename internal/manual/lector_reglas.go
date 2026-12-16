@@ -9,26 +9,20 @@ import (
 	Merp "github.com/lyebon/merp_role_playing_game/internal/manual/merp_manual_struct"
 )
 
-func CargadorRaza() (map[string]Merp.EstructuraBasica, error) {
-	glosarioRaza := map[string]Merp.EstructuraBasica{}
-
+func CargadorRaza() (Merp.TiposRaza, error) {
 	infoCargada, err := lector[Merp.TiposRaza]("raza.json")
 	if err != nil {
-		return glosarioRaza, err
+		return Merp.TiposRaza{}, err
 	}
-	glosarioRaza["enano"] = infoCargada.Enano
-	glosarioRaza["umli"] = infoCargada.Umly
-	glosarioRaza["noldor"] = infoCargada.Noldor
-	glosarioRaza["sindar"] = infoCargada.Sindar
-	glosarioRaza["silvano"] = infoCargada.Silvano
-	glosarioRaza["medio_elfo"] = infoCargada.MedioElfo
-	glosarioRaza["hobbit"] = infoCargada.Hobbit
-	glosarioRaza["orco"] = infoCargada.Orco
-	glosarioRaza["uruk_hai"] = infoCargada.UrukHai
-	glosarioRaza["medio_orco"] = infoCargada.MedioOrco
-	glosarioRaza["troll"] = infoCargada.Troll
-	glosarioRaza["olog_hai"] = infoCargada.OlogHai
-	glosarioRaza["medio_troll"] = infoCargada.MedioTroll
+	return infoCargada, nil
+}
+
+func CargadorProfesion() (Merp.Profesiones, error) {
+	infoCargada, err := lector[Merp.Profesiones]("profesion.json")
+	if err != nil {
+		return Merp.Profesiones{}, err
+	}
+	return infoCargada, nil
 }
 
 func getRuleFilePath(file string) (string, error) {
@@ -46,14 +40,14 @@ func lector[T any](path string) (T, error) {
 
 	file, err := os.Open(home)
 	if err != nil {
-		return glosario, fmt.Errorf("File not found %v", err)
+		return glosario, fmt.Errorf("error: archivo no encontrado %v", err)
 	}
 	defer file.Close()
 
 	decode := json.NewDecoder(file)
 	err = decode.Decode(&glosario)
 	if err != nil {
-		return glosario, fmt.Errorf("File not decode %v", err)
+		return glosario, fmt.Errorf("error: archivo no decodificado %v", err)
 	}
 
 	return glosario, err

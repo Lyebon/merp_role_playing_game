@@ -16,7 +16,7 @@ type TiradasResistencia struct {
 	Enfermedad   int `json:"enfermedad"`
 }
 
-type EstructuraBasica struct {
+type EstructuraBasicaRaza struct {
 	Caracteristicas          `json:"caracteristicas"`
 	TiradasResistencia       `json:"tiradas_resistencia"`
 	Habilidades              map[string]int `json:"habilidades"`
@@ -27,36 +27,36 @@ type EstructuraBasica struct {
 }
 
 type TiposRaza struct {
-	Enano      EstructuraBasica `json:"enano"`
-	Umly       EstructuraBasica `json:"umly"`
-	Noldor     EstructuraBasica `json:"noldor"`
-	Sindar     EstructuraBasica `json:"sindar"`
-	Silvano    EstructuraBasica `json:"silvano"`
-	MedioElfo  EstructuraBasica `json:"medio_elfo"`
-	Hobbit     EstructuraBasica `json:"hobbit"`
-	Humano     SubRazaHumano    `json:"humano"`
-	Orco       EstructuraBasica `json:"orco"`
-	UrukHai    EstructuraBasica `json:"uruk_hai"`
-	MedioOrco  EstructuraBasica `json:"medio_orco"`
-	Troll      EstructuraBasica `json:"troll"`
-	OlogHai    EstructuraBasica `json:"olog_hai"`
-	MedioTroll EstructuraBasica `json:"medio_troll"`
+	Enano      EstructuraBasicaRaza `json:"enano"`
+	Umly       EstructuraBasicaRaza `json:"umly"`
+	Noldor     EstructuraBasicaRaza `json:"noldor"`
+	Sindar     EstructuraBasicaRaza `json:"sindar"`
+	Silvano    EstructuraBasicaRaza `json:"silvano"`
+	MedioElfo  EstructuraBasicaRaza `json:"medio_elfo"`
+	Hobbit     EstructuraBasicaRaza `json:"hobbit"`
+	Humano     SubRazaHumano        `json:"humano"`
+	Orco       EstructuraBasicaRaza `json:"orco"`
+	UrukHai    EstructuraBasicaRaza `json:"uruk_hai"`
+	MedioOrco  EstructuraBasicaRaza `json:"medio_orco"`
+	Troll      EstructuraBasicaRaza `json:"troll"`
+	OlogHai    EstructuraBasicaRaza `json:"olog_hai"`
+	MedioTroll EstructuraBasicaRaza `json:"medio_troll"`
 }
 
 type SubRazaHumano struct {
-	Beornida           EstructuraBasica `json:"beornida"`
-	NumeroneanoNegro   EstructuraBasica `json:"numenoreano_negro"`
-	Corsario           EstructuraBasica `json:"corsario"`
-	Dorwinadan         EstructuraBasica `json:"dorwinadan"`
-	Dunadan            EstructuraBasica `json:"dunadan"`
-	Dunlendino         EstructuraBasica `json:"dunlendino"`
-	HombreDelEste      EstructuraBasica `json:"hombre_del_este"`
-	Haradan            EstructuraBasica `json:"haradan"`
-	Lossadan           EstructuraBasica `json:"lossadan"`
-	Rohir              EstructuraBasica `json:"rohir"`
-	Campesino          EstructuraBasica `json:"campesino"`
-	Burgues            EstructuraBasica `json:"burgues"`
-	Variag             EstructuraBasica `json:"variag"`
-	HombreDeLosBosques EstructuraBasica `json:"hombre_de_los_bosques"`
-	Wose               EstructuraBasica `json:"wose"`
+	Beornida           EstructuraBasicaRaza `json:"beornida"`
+	NumeroneanoNegro   EstructuraBasicaRaza `json:"numenoreano_negro"`
+	Corsario           EstructuraBasicaRaza `json:"corsario"`
+	Dorwinadan         EstructuraBasicaRaza `json:"dorwinadan"`
+	Dunadan            EstructuraBasicaRaza `json:"dunadan"`
+	Dunlendino         EstructuraBasicaRaza `json:"dunlendino"`
+	HombreDelEste      EstructuraBasicaRaza `json:"hombre_del_este"`
+	Haradan            EstructuraBasicaRaza `json:"haradan"`
+	Lossadan           EstructuraBasicaRaza `json:"lossadan"`
+	Rohir              EstructuraBasicaRaza `json:"rohir"`
+	Campesino          EstructuraBasicaRaza `json:"campesino"`
+	Burgues            EstructuraBasicaRaza `json:"burgues"`
+	Variag             EstructuraBasicaRaza `json:"variag"`
+	HombreDeLosBosques EstructuraBasicaRaza `json:"hombre_de_los_bosques"`
+	Wose               EstructuraBasicaRaza `json:"wose"`
 }

@@ -1,31 +1,17 @@
 {
     "guerrero": {
       "caracteristica_principal": "fue",
-      "dominios": [
-        "esencia",
-        "canalizacion"
-      ],
+      "dominios":{
+        "esencia": true,
+        "canalizacion": true
+      },
       "elige_dominio": true,
-      "bonificaciones_por_nivel": [
+      "bonificaciones_por_nivel":
         {
-          "bono": 1,
-          "aplica_a": [
-            "habilidades_generales"
-          ]
+            "habilidades_generales": 1,
+            "desarrollo_fisico": 2,
+            "habilidades_armas": 3
         },
-        {
-          "bono": 2,
-          "aplica_a": [
-            "desarrollo_fisico"
-          ]
-        },
-        {
-          "bono": 3,
-          "aplica_a": [
-            "habilidades_armas"
-          ]
-        }
-      ],
       "subida_nivel":{
       "movimiento_maniobra": 3,
       "habilidades_armas": 5,
@@ -36,32 +22,18 @@
     },
     "explorador": {
       "caracteristica_principal": "agi",
-      "dominios": [
-        "esencia",
-        "canalizacion"
-      ],
+      "dominios":{
+        "esencia": true,
+        "canalizacion": true
+      },
       "elige_dominio": true,
-      "bonificaciones_por_nivel": [
+      "bonificaciones_por_nivel": 
         {
-          "bono": 1,
-          "aplica_a": [
-            "habilidades_armas",
-            "habilidades_generales"
-          ]
+            "habilidades_armas": 1,
+            "habilidades_generales": 1,
+            "habilidades_subterfugio": 2,
+            "percepcion": 2
         },
-        {
-          "bono": 2,
-          "aplica_a": [
-            "habilidades_subterfugio"
-          ]
-        },
-        {
-          "bono": 3,
-          "aplica_a": [
-            "percepcion"
-          ]
-        }
-      ],
     "subida_nivel": {
       "movimiento_maniobra": 1,
       "habilidades_armas": 3,
@@ -73,58 +45,41 @@
     },
     "mago": {
       "caracteristica_principal": "int",
-      "dominios": [
-        "esencia"
-      ],
+      "dominios": {
+        "esencia": true
+      },
       "elige_dominio": false,
-      "bonificaciones_por_nivel": [
-        {
-          "bono": 2,
-          "aplica_a": [
-            "leer_runas",
-            "usar_objetos",
-            "sortilegios_base"
-          ]
+      "subida":{
+      "bonificaciones_por_nivel": {
+            "leer_runas": 2,
+            "usar_objetos": 2,
+            "sortilegios_base": 2,
+            "sortilegios_dirigidos": 3
         },
-        {
-          "bono": 3,
-          "aplica_a": [
-            "sortilegios_dirigidos"
-          ]
-        }
-      ],
       "subida_nivel":{
       "habilidades_generales": 2,
       "habilidades_magicas": 5,
       "desarrollo_fisico": 1,
       "idiomas": 2,
       "listas_sortilegio": 5
-    }
+    }}
     },
     "animista": {
       "caracteristica_principal": "intu",
-      "dominios": [
-        "canalizacion"
-      ],
+      "dominios":{
+        "canalizacion": true
+      },
       "elige_dominio": false,
-      "bonificaciones_por_nivel": [
+      "subida":{
+      "bonificaciones_por_nivel":
         {
-          "bono": 1,
-          "aplica_a": [
-            "leer_runas",
-            "usar_objetos",
-            "habilidades_generales",
-            "percepcion"
-          ]
+          "leer_runas": 1,
+          "usar_objetos": 1,
+          "habilidades_generales": 1,
+          "percepcion": 1,
+          "sortilegios_dirigidos": 2,
+          "sortilegios_base": 2
         },
-        {
-          "bono": 2,
-          "aplica_a": [
-            "sortilegios_dirigidos",
-            "sortilegios_base"
-          ]
-        }
-      ],
       "subida_nivel":{
       "movimiento_maniobra": 1,
       "habilidades_armas": 1,
@@ -134,30 +89,22 @@
       "desarrollo_fisico": 1,
       "idiomas": 2,
       "listas_sortilegio": 5
-    }
+    }}
     },
     "montaraz": {
       "caracteristica_principal": "con",
-      "dominios": [
-        "canalizacion"
-      ],
+      "dominios":{
+        "canalizacion": true
+      },
       "elige_dominio": false,
-      "bonificaciones_por_nivel": [
+      "subida":{
+      "bonificaciones_por_nivel":
         {
-          "bono": 2,
-          "aplica_a": [
-            "habilidades_armas",
-            "percepcion",
-            "acechar_esconder"
-          ]
+            "habilidades_armas": 2,
+            "percepcion": 2,
+            "acechar_esconder": 2,
+            "habilidades_generales": 3
         },
-        {
-          "bono": 3,
-          "aplica_a": [
-            "habilidades_generales"
-          ]
-        }
-      ],
       "subida_nivel":{
       "movimiento_maniobra": 2,
       "habilidades_armas": 3,
@@ -167,26 +114,24 @@
       "idiomas": 1,
       "listas_sortilegio": 1
     }
+  }
     },
     "bardo": {
       "caracteristica_principal": "pre",
-      "dominios": [
-        "esencia"
-      ],
+      "dominios": {
+        "esencia": true
+      },
       "elige_dominio": false,
-      "bonificaciones_por_nivel": [
+      "subida":{
+      "bonificaciones_por_nivel":
         {
-          "bono": 1,
-          "aplica_a": [
-            "habilidades_armas",
-            "habilidades_generales",
-            "habilidades_subterfugio",
-            "habilidades_magicas",
-            "sortilegios_base",
-            "percepcion"
-          ]
-        }
-      ],
+          "habilidades_armas": 1,
+          "habilidades_generales": 1,
+          "habilidades_subterfugio": 1,
+          "habilidades_magicas": 1,
+          "sortilegios_base": 1,
+          "percepcion": 1
+        },
       "subida_nivel":{
       "habilidades_armas": 2,
       "habilidades_generales": 2,
@@ -196,5 +141,6 @@
       "idiomas": 3,
       "listas_sortilegio": 2
     }
-    }
+  }
+  }
   }
