@@ -5,25 +5,7 @@ import (
 	"fmt"
 	"os"
 	"path/filepath"
-
-	Merp "github.com/lyebon/merp_role_playing_game/internal/manual/merp_manual_struct"
 )
-
-func CargadorRaza() (Merp.TiposRaza, error) {
-	infoCargada, err := lector[Merp.TiposRaza]("raza.json")
-	if err != nil {
-		return Merp.TiposRaza{}, err
-	}
-	return infoCargada, nil
-}
-
-func CargadorProfesion() (Merp.Profesiones, error) {
-	infoCargada, err := lector[Merp.Profesiones]("profesion.json")
-	if err != nil {
-		return Merp.Profesiones{}, err
-	}
-	return infoCargada, nil
-}
 
 func getRuleFilePath(file string) (string, error) {
 	home, err := filepath.Abs("./internal/manual/recursos")

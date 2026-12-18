@@ -68,7 +68,6 @@
         "canalizacion": true
       },
       "elige_dominio": false,
-      "subida":{
       "bonificaciones_por_nivel":
         {
           "leer_runas": 1,
@@ -86,7 +85,6 @@
       "desarrollo_fisico": 1,
       "idiomas": 2,
       "listas_sortilegio": 5
-    }
     },
     "montaraz": {
       "caracteristica_principal": "con",
