@@ -33,17 +33,17 @@
       {
         "min": 79,
         "max": 91,
-        "raza": "elfo_silvano"
+        "raza": "silvano"
       },
       {
         "min": 92,
         "max": 97,
-        "raza": "elfo_sindar"
+        "raza": "sindar"
       },
       {
         "min": 98,
         "max": 100,
-        "raza": "elfo_noldor"
+        "raza": "noldor"
       }
     ],
   "tirada_cultura_humana": [

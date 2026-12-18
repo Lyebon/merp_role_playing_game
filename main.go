@@ -16,12 +16,12 @@ type apiConfig struct {
 func main() {
 	rza, err := Loader.CargadorRaza()
 	if err != nil {
-		log.Fatal("error: manual de razas no cargo - &v", err)
+		log.Fatal("error: manual de razas no cargo", err)
 	}
 
 	pfsn, err := Loader.CargadorProfesion()
 	if err != nil {
-		log.Fatal("error: manual de profesiones no cargo - &v", err)
+		log.Fatal("error: manual de profesiones no cargo", err)
 	}
 
 	cfg := apiConfig{

@@ -37,6 +37,9 @@ func getRuleFilePath(file string) (string, error) {
 func lector[T any](path string) (T, error) {
 	var glosario T
 	home, err := getRuleFilePath(path)
+	if err != nil {
+		return glosario, fmt.Errorf("error: archivo no encontrado %v", err)
+	}
 
 	file, err := os.Open(home)
 	if err != nil {

@@ -16,19 +16,70 @@ type TiradasResistencia struct {
 	Enfermedad   int `json:"enfermedad"`
 }
 
+type Habilidades struct {
+	SinArmadura          int `json:"sin_armadura"`
+	Cuero                int `json:"cuero"`
+	CueroEndurecido      int `json:"cuero_endurecido"`
+	CotaDeMalla          int `json:"cota_de_malla"`
+	Coraza               int `json:"coraza"`
+	DeFilo               int `json:"de_filo"`
+	Contundentes         int `json:"contundentes"`
+	A2Manos              int `json:"a_2_manos"`
+	Arrojadizas          int `json:"arrojadizas"`
+	Proyectiles          int `json:"proyectiles"`
+	ArmasDeAsta          int `json:"armas_de_asta"`
+	Montar               int `json:"montar"`
+	Trepar               int `json:"trepar"`
+	Nadar                int `json:"nadar"`
+	Rastrear             int `json:"rastrear"`
+	Emboscar             int `json:"emboscar"`
+	AcecharEsconder      int `json:"acechar_esconder"`
+	AbrirCerraduras      int `json:"abrir_cerraduras"`
+	DesactivarTrampas    int `json:"desactivar_trampas"`
+	LeerRunas            int `json:"leer_runas"`
+	UsarObjetos          int `json:"usar_objetos"`
+	SortilegiosDirigidos int `json:"sortilegios_dirigidos"`
+	Percepcion           int `json:"percepcion"`
+	DesarrolloFisico     int `json:"desarrollo_fisico"`
+}
+
+type Idiomas struct {
+	Adunaico    int `json:"adunaico"`
+	Apysaico    int `json:"apysaico"`
+	Atliduk     int `json:"atliduk"`
+	Dunael      int `json:"dunael"`
+	Haradaico   int `json:"haradaico"`
+	Khuzdul     int `json:"khuzdul"`
+	Kuduk       int `json:"kuduk"`
+	Labba       int `json:"labba"`
+	LenguaNegra int `json:"lengua_negra"`
+	Logathig    int `json:"logathig"`
+	Nahaiduk    int `json:"nahaiduk"`
+	Oestron     int `json:"oestron"`
+	Orco        int `json:"orco"`
+	Pukael      int `json:"pukael"`
+	Quenya      int `json:"quenya"`
+	Rohirrico   int `json:"rohirrico"`
+	Silvano     int `json:"silvano"`
+	Sindarin    int `json:"sindarin"`
+	Umitico     int `json:"umitico"`
+	Varadja     int `json:"varadja"`
+	Waildyth    int `json:"waildyth"`
+}
+
 type EstructuraBasicaRaza struct {
 	Caracteristicas          `json:"caracteristicas"`
 	TiradasResistencia       `json:"tiradas_resistencia"`
-	Habilidades              map[string]int `json:"habilidades"`
-	ProbListaSortilegios     int            `json:"prob_lista_sortilegios"`
-	GradosAdicionalesIdiomas int            `json:"grados_adicionales_idiomas"`
-	PuntosHistorial          int            `json:"puntos_historial"`
-	Idiomas                  map[string]int `json:"idiomas"`
+	Habilidades              `json:"habilidades"`
+	ProbListaSortilegios     int `json:"prob_lista_sortilegios"`
+	GradosAdicionalesIdiomas int `json:"grados_adicionales_idiomas"`
+	PuntosHistorial          int `json:"puntos_historial"`
+	Idiomas                  `json:"idiomas"`
 }
 
 type TiposRaza struct {
 	Enano      EstructuraBasicaRaza `json:"enano"`
-	Umly       EstructuraBasicaRaza `json:"umly"`
+	Umli       EstructuraBasicaRaza `json:"umli"`
 	Noldor     EstructuraBasicaRaza `json:"noldor"`
 	Sindar     EstructuraBasicaRaza `json:"sindar"`
 	Silvano    EstructuraBasicaRaza `json:"silvano"`

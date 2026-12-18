@@ -6,8 +6,7 @@
         "canalizacion": true
       },
       "elige_dominio": true,
-      "bonificaciones_por_nivel":
-        {
+      "bonificaciones_por_nivel": {
             "habilidades_generales": 1,
             "desarrollo_fisico": 2,
             "habilidades_armas": 3
@@ -49,7 +48,6 @@
         "esencia": true
       },
       "elige_dominio": false,
-      "subida":{
       "bonificaciones_por_nivel": {
             "leer_runas": 2,
             "usar_objetos": 2,
@@ -62,7 +60,7 @@
       "desarrollo_fisico": 1,
       "idiomas": 2,
       "listas_sortilegio": 5
-    }}
+    }
     },
     "animista": {
       "caracteristica_principal": "intu",
@@ -80,7 +78,6 @@
           "sortilegios_dirigidos": 2,
           "sortilegios_base": 2
         },
-      "subida_nivel":{
       "movimiento_maniobra": 1,
       "habilidades_armas": 1,
       "habilidades_generales": 2,
@@ -89,7 +86,7 @@
       "desarrollo_fisico": 1,
       "idiomas": 2,
       "listas_sortilegio": 5
-    }}
+    }
     },
     "montaraz": {
       "caracteristica_principal": "con",
@@ -97,7 +94,6 @@
         "canalizacion": true
       },
       "elige_dominio": false,
-      "subida":{
       "bonificaciones_por_nivel":
         {
             "habilidades_armas": 2,
@@ -114,7 +110,6 @@
       "idiomas": 1,
       "listas_sortilegio": 1
     }
-  }
     },
     "bardo": {
       "caracteristica_principal": "pre",
@@ -122,7 +117,6 @@
         "esencia": true
       },
       "elige_dominio": false,
-      "subida":{
       "bonificaciones_por_nivel":
         {
           "habilidades_armas": 1,
@@ -140,7 +134,6 @@
       "desarrollo_fisico": 1,
       "idiomas": 3,
       "listas_sortilegio": 2
-    }
   }
   }
   }

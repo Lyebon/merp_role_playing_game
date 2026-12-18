@@ -749,8 +749,9 @@
       "oestron": 2,
       "sindarin": 2
     }
+    }
     },
-    "wose": {
+        "wose": {
         "caracteristicas": {
         "fue": 0,
         "agi": 0,
@@ -786,7 +787,6 @@
       "dunael": 2,
       "oestron": 2
         }
-    }
     },
     "orco": {
       "caracteristicas": {

@@ -17,14 +17,16 @@ type BonificadorNivel struct {
 	LeerRunas              int `json:"leer_runas"`
 	UsarObjetos            int `json:"usar_objetos"`
 	SortilegiosDirigidos   int `json:"sortilegios_dirigidos"`
-	Persepcion             int `json:"persepcion"`
+	SortilegiosBase        int `json:"sortilegios_base"`
+	AcecharEsconder        int `json:"acechar_esconder"`
+	Percepcion             int `json:"percepcion"`
 	DesarrolloFisico       int `json:"desarrollo_fisico"`
 	Idiomas                int `json:"idiomas"`
 	ListasSortilegio       int `json:"listas_sortilegio"`
 }
 
 type DominioMagico struct {
-	Escencia     bool `json:"escencia"`
+	Esencia      bool `json:"esencia"`
 	Canalizacion bool `json:"canalizacion"`
 }
 type EstructuraBasicaProfesion struct {
