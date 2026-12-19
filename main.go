@@ -4,31 +4,31 @@ import (
 	"fmt"
 	"log"
 
-	Loader "github.com/lyebon/merp_role_playing_game/internal/manual"
-	Merp "github.com/lyebon/merp_role_playing_game/internal/manual/merp_manual_struct"
+	Loader "github.com/Lyebon/merp_role_playing_game/internal/manual"
+	"github.com/Lyebon/merp_role_playing_game/internal/manual/merp"
 )
 
 type apiConfig struct {
-	reglasRaza      *Merp.TiposRaza
-	reglasProfesion *Merp.Profesiones
+	reglasRaza      map[string]merp.EstructuraBasicaRaza
+	reglasProfesion merp.Profesiones
 }
 
 func main() {
 	rza, err := Loader.CargadorRaza()
 	if err != nil {
-		log.Fatal("error: manual de razas no cargo", err)
+		log.Fatal("error: manual de razas no cargo\n", err)
 	}
 
 	pfsn, err := Loader.CargadorProfesion()
 	if err != nil {
-		log.Fatal("error: manual de profesiones no cargo", err)
+		log.Fatal("error: manual de profesiones no cargo\n", err)
 	}
 
 	cfg := apiConfig{
-		reglasRaza:      &rza,
-		reglasProfesion: &pfsn,
+		reglasRaza:      rza,
+		reglasProfesion: pfsn,
 	}
 
-	fmt.Println(cfg.reglasRaza)
+	cfg.imprimirRazas()
 	fmt.Println(cfg.reglasProfesion)
 }

@@ -1,27 +1,27 @@
 package manual
 
-import Merp "github.com/lyebon/merp_role_playing_game/internal/manual/merp_manual_struct"
+import merp "github.com/Lyebon/merp_role_playing_game/internal/manual/merp"
 
-func CargadorRaza() (Merp.TiposRaza, error) {
-	infoCargada, err := lector[Merp.TiposRaza]("raza.json")
+func CargadorRaza() (map[string]merp.EstructuraBasicaRaza, error) {
+	infoCargada, err := lector[map[string]merp.EstructuraBasicaRaza]("raza.json")
 	if err != nil {
-		return Merp.TiposRaza{}, err
+		return map[string]merp.EstructuraBasicaRaza{}, err
 	}
 	return infoCargada, nil
 }
 
-func CargadorProfesion() (Merp.Profesiones, error) {
-	infoCargada, err := lector[Merp.Profesiones]("profesion.json")
+func CargadorProfesion() (merp.Profesiones, error) {
+	infoCargada, err := lector[merp.Profesiones]("profesion.json")
 	if err != nil {
-		return Merp.Profesiones{}, err
+		return merp.Profesiones{}, err
 	}
 	return infoCargada, nil
 }
 
-func CargadorTablaBonifCar() ([]Merp.TablaBonifCar, error) {
-	infoCargada, err := lector[[]Merp.TablaBonifCar]("profesion.json")
+func CargadorTablaBonifCar() ([]merp.TablaBonifCar, error) {
+	infoCargada, err := lector[[]merp.TablaBonifCar]("bonificador_caracteristicas.json")
 	if err != nil {
-		return []Merp.TablaBonifCar{}, err
+		return []merp.TablaBonifCar{}, err
 	}
 	return infoCargada, nil
 }

@@ -1,996 +1,994 @@
 {
-"enano": {
-        "caracteristicas": {
-            "fue": 5,
-            "agi": -5,
-            "con": 15,
-            "inte": 0,
-            "intu": -5,
-            "pre": -5
-        },
-        "tiradas_resistencia": {
-            "esencia": 40,
-            "canalizacion": 0,
-            "veneno": 10,
-            "enfermedad": 10
-        },
-        "habilidades": {
-            "sin_armadura": 1,
-            "cuero_endurecido": 1,
-            "cota_de_malla": 3,
-            "contundentes": 4,
-            "arrojadizas": 1,
-            "trepar": 1,
-            "abrir_cerraduras": 1,
-            "desactivar_trampas": 1,
-            "desarrollo_fisico": 3,
-            "percepcion": 2
-        },
-        "prob_lista_sortilegios": 3,
-        "grados_adicionales_idiomas": 4,
-        "puntos_historial": 4,
-        "idiomas": {
+  "enano": {
+    "caracteristicas": {
+      "fue": 5,
+      "agi": -5,
+      "con": 15,
+      "inte": 0,
+      "intu": -5,
+      "pre": -5
+    },
+    "tiradas_resistencia": {
+      "esencia": 40,
+      "canalizacion": 0,
+      "veneno": 10,
+      "enfermedad": 10
+    },
+    "habilidades": {
+      "sin_armadura": 1,
+      "cuero_endurecido": 1,
+      "cota_de_malla": 3,
+      "contundentes": 4,
+      "arrojadizas": 1,
+      "trepar": 1,
+      "abrir_cerraduras": 1,
+      "desactivar_trampas": 1,
+      "desarrollo_fisico": 3,
+      "percepcion": 2
+    },
+    "prob_lista_sortilegios": 3,
+    "grados_adicionales_idiomas": 4,
+    "puntos_historial": 4,
+    "idiomas": {
       "khuzdul": 5,
       "oestron": 5,
       "sindarin": 3
-        }
+    }
+  },
+  "umli": {
+    "caracteristicas": {
+      "fue": 5,
+      "agi": 0,
+      "con": 10,
+      "inte": 0,
+      "intu": -5,
+      "pre": -5
     },
-"umli": {
-        "caracteristicas": {
-        "fue": 5,
-        "agi": 0,
-        "con": 10,
-        "inte": 0,
-        "intu": -5,
-        "pre": -5
-      },
-      "tiradas_resistencia": {
-        "esencia": 20,
-        "canalizacion": 0,
-        "veneno": 5,
-        "enfermedad": 5
-      },
-      "habilidades": {
-        "sin_armadura": 1,
-        "cuero": 3,
-        "cuero_endurecido": 3,
-        "contundentes": 3,
-        "a_2_manos": 1,
-        "arrojadizas": 1,
-        "nadar": 1,
-        "acechar_esconder": 1,
-        "desarrollo_fisico": 2,
-        "percepcion": 1
-      },
-      "prob_lista_sortilegios": 5,
-      "grados_adicionales_idiomas": 3,
-      "puntos_historial": 4,
-      "idiomas":{
+    "tiradas_resistencia": {
+      "esencia": 20,
+      "canalizacion": 0,
+      "veneno": 5,
+      "enfermedad": 5
+    },
+    "habilidades": {
+      "sin_armadura": 1,
+      "cuero": 3,
+      "cuero_endurecido": 3,
+      "contundentes": 3,
+      "a_2_manos": 1,
+      "arrojadizas": 1,
+      "nadar": 1,
+      "acechar_esconder": 1,
+      "desarrollo_fisico": 2,
+      "percepcion": 1
+    },
+    "prob_lista_sortilegios": 5,
+    "grados_adicionales_idiomas": 3,
+    "puntos_historial": 4,
+    "idiomas": {
       "umitico": 5,
       "labba": 2,
       "oestron": 2,
       "khuzdul": 1
     }
+  },
+  "noldor": {
+    "caracteristicas": {
+      "fue": 0,
+      "agi": 15,
+      "con": 10,
+      "inte": 5,
+      "intu": 5,
+      "pre": 15
     },
-"noldor": {
-        "caracteristicas": {
-        "fue": 0,
-        "agi": 15,
-        "con": 10,
-        "inte": 5,
-        "intu": 5,
-        "pre": 15
-      },
-      "tiradas_resistencia": {
-        "esencia": 0,
-        "canalizacion": 0,
-        "veneno": 10,
-        "enfermedad": 100
-      },
-      "habilidades": {
-        "sin_armadura": 1,
-        "de_filo": 1,
-        "proyectiles": 1,
-        "montar": 1,
-        "nadar": 2,
-        "acechar_esconder": 2,
-        "leer_runas": 2,
-        "usar_objetos": 1,
-        "desarrollo_fisico": 1,
-        "percepcion": 3
-      },
-      "prob_lista_sortilegios": 40,
-      "grados_adicionales_idiomas": 10,
-      "puntos_historial": 2,
-      "idiomas":{
+    "tiradas_resistencia": {
+      "esencia": 0,
+      "canalizacion": 0,
+      "veneno": 10,
+      "enfermedad": 100
+    },
+    "habilidades": {
+      "sin_armadura": 1,
+      "de_filo": 1,
+      "proyectiles": 1,
+      "montar": 1,
+      "nadar": 2,
+      "acechar_esconder": 2,
+      "leer_runas": 2,
+      "usar_objetos": 1,
+      "desarrollo_fisico": 1,
+      "percepcion": 3
+    },
+    "prob_lista_sortilegios": 40,
+    "grados_adicionales_idiomas": 10,
+    "puntos_historial": 2,
+    "idiomas": {
       "quenya": 5,
       "oestron": 5,
       "sindarin": 5,
       "adunaico": 3
     }
-    },
-"sindar": {
+  },
+  "sindar": {
     "caracteristicas": {
-        "fue": 0,
-        "agi": 10,
-        "con": 5,
-        "inte": 0,
-        "intu": 5,
-        "pre": 10
-      },
-      "tiradas_resistencia": {
-        "esencia": 0,
-        "canalizacion": 0,
-        "veneno": 10,
-        "enfermedad": 100
-      },
-      "habilidades": {
-        "sin_armadura": 1,
-        "de_filo": 1,
-        "proyectiles": 2,
-        "trepar": 1,
-        "montar": 1,
-        "nadar": 2,
-        "acechar_esconder": 3,
-        "leer_runas": 1,
-        "usar_objetos": 1,
-        "desarrollo_fisico": 1,
-        "percepcion": 3
-      },
-      "prob_lista_sortilegios": 30,
-      "grados_adicionales_idiomas": 8,
-      "puntos_historial": 3,
-      "idiomas":{
+      "fue": 0,
+      "agi": 10,
+      "con": 5,
+      "inte": 0,
+      "intu": 5,
+      "pre": 10
+    },
+    "tiradas_resistencia": {
+      "esencia": 0,
+      "canalizacion": 0,
+      "veneno": 10,
+      "enfermedad": 100
+    },
+    "habilidades": {
+      "sin_armadura": 1,
+      "de_filo": 1,
+      "proyectiles": 2,
+      "trepar": 1,
+      "montar": 1,
+      "nadar": 2,
+      "acechar_esconder": 3,
+      "leer_runas": 1,
+      "usar_objetos": 1,
+      "desarrollo_fisico": 1,
+      "percepcion": 3
+    },
+    "prob_lista_sortilegios": 30,
+    "grados_adicionales_idiomas": 8,
+    "puntos_historial": 3,
+    "idiomas": {
       "sindarin": 5,
       "oestron": 5,
       "silvano": 4,
       "quenya": 3
     }
+  },
+  "silvano": {
+    "caracteristicas": {
+      "fue": 0,
+      "agi": 10,
+      "con": 0,
+      "inte": 0,
+      "intu": 5,
+      "pre": 5
     },
-    "silvano": {
-        "caracteristicas": {
-        "fue": 0,
-        "agi": 10,
-        "con": 0,
-        "inte": 0,
-        "intu": 5,
-        "pre": 5
-      },
-      "tiradas_resistencia": {
-        "esencia": 0,
-        "canalizacion": 0,
-        "veneno": 10,
-        "enfermedad": 100
-      },
-      "habilidades": {
-        "sin_armadura": 1,
-        "de_filo": 1,
-        "proyectiles": 3,
-        "trepar": 2,
-        "montar": 1,
-        "nadar": 3,
-        "acechar_esconder": 4,
-        "leer_runas": 1,
-        "desarrollo_fisico": 1,
-        "percepcion": 3
-      },
-      "prob_lista_sortilegios": 20,
-      "grados_adicionales_idiomas": 6,
-      "puntos_historial": 4,
-      "idiomas":{
+    "tiradas_resistencia": {
+      "esencia": 0,
+      "canalizacion": 0,
+      "veneno": 10,
+      "enfermedad": 100
+    },
+    "habilidades": {
+      "sin_armadura": 1,
+      "de_filo": 1,
+      "proyectiles": 3,
+      "trepar": 2,
+      "montar": 1,
+      "nadar": 3,
+      "acechar_esconder": 4,
+      "leer_runas": 1,
+      "desarrollo_fisico": 1,
+      "percepcion": 3
+    },
+    "prob_lista_sortilegios": 20,
+    "grados_adicionales_idiomas": 6,
+    "puntos_historial": 4,
+    "idiomas": {
       "silvano": 5,
       "sindarin": 5,
       "oestron": 4,
       "quenya": 2
     }
+  },
+  "medio_elfo": {
+    "caracteristicas": {
+      "fue": 5,
+      "agi": 5,
+      "con": 5,
+      "inte": 0,
+      "intu": 0,
+      "pre": 5
     },
-    "medio_elfo": {
-        "caracteristicas": {
-        "fue": 5,
-        "agi": 5,
-        "con": 5,
-        "inte": 0,
-        "intu": 0,
-        "pre": 5
-      },
-      "tiradas_resistencia": {
-        "esencia": 0,
-        "canalizacion": 0,
-        "veneno": 5,
-        "enfermedad": 50
-      },
-      "habilidades": {
-        "sin_armadura": 1,
-        "cuero_endurecido": 1,
-        "cota_de_malla": 1,
-        "de_filo": 1,
-        "proyectiles": 2,
-        "trepar": 1,
-        "montar": 1,
-        "nadar": 1,
-        "acechar_esconder": 2,
-        "leer_runas": 1,
-        "desarrollo_fisico": 1,
-        "percepcion": 1
-      },
-      "prob_lista_sortilegios": 10,
-      "grados_adicionales_idiomas": 4,
-      "puntos_historial": 3,
-      "idiomas":{
+    "tiradas_resistencia": {
+      "esencia": 0,
+      "canalizacion": 0,
+      "veneno": 5,
+      "enfermedad": 50
+    },
+    "habilidades": {
+      "sin_armadura": 1,
+      "cuero_endurecido": 1,
+      "cota_de_malla": 1,
+      "de_filo": 1,
+      "proyectiles": 2,
+      "trepar": 1,
+      "montar": 1,
+      "nadar": 1,
+      "acechar_esconder": 2,
+      "leer_runas": 1,
+      "desarrollo_fisico": 1,
+      "percepcion": 1
+    },
+    "prob_lista_sortilegios": 10,
+    "grados_adicionales_idiomas": 4,
+    "puntos_historial": 3,
+    "idiomas": {
       "oestron": 5,
       "sindarin": 5,
       "quenya": 3
     }
+  },
+  "hobbit": {
+    "caracteristicas": {
+      "fue": -20,
+      "agi": 15,
+      "con": 15,
+      "inte": 0,
+      "intu": -5,
+      "pre": -5
     },
-    "hobbit": {
-        "caracteristicas": {
-        "fue": -20,
-        "agi": 15,
-        "con": 15,
-        "inte": 0,
-        "intu": -5,
-        "pre": -5
-      },
-      "tiradas_resistencia": {
-        "esencia": 50,
-        "canalizacion": 20,
-        "veneno": 30,
-        "enfermedad": 15
-      },
-      "habilidades": {
-        "sin_armadura": 1,
-        "arrojadizas": 2,
-        "proyectiles": 2,
-        "trepar": 2,
-        "acechar_esconder": 5,
-        "abrir_cerraduras": 1,
-        "desactivar_trampas": 1,
-        "desarrollo_fisico": 2,
-        "percepcion": 4
-      },
-      "prob_lista_sortilegios": 0,
-      "grados_adicionales_idiomas": 3,
-      "puntos_historial": 5,
-      "idiomas":{
+    "tiradas_resistencia": {
+      "esencia": 50,
+      "canalizacion": 20,
+      "veneno": 30,
+      "enfermedad": 15
+    },
+    "habilidades": {
+      "sin_armadura": 1,
+      "arrojadizas": 2,
+      "proyectiles": 2,
+      "trepar": 2,
+      "acechar_esconder": 5,
+      "abrir_cerraduras": 1,
+      "desactivar_trampas": 1,
+      "desarrollo_fisico": 2,
+      "percepcion": 4
+    },
+    "prob_lista_sortilegios": 0,
+    "grados_adicionales_idiomas": 3,
+    "puntos_historial": 5,
+    "idiomas": {
       "kuduk": 5,
       "oestron": 5
     }
+  },
+  "beornida": {
+    "caracteristicas": {
+      "fue": 5,
+      "agi": 0,
+      "con": 0,
+      "inte": 0,
+      "intu": 0,
+      "pre": 0
     },
-    "humano":{
-     "beornida": {
-      "caracteristicas": {
-        "fue": 5,
-        "agi": 0,
-        "con": 0,
-        "inte": 0,
-        "intu": 0,
-        "pre": 0
-      },
-      "tiradas_resistencia": {
-        "esencia": 0,
-        "canalizacion": 0,
-        "veneno": 0,
-        "enfermedad": 0
-      },
-      "habilidades": {
-        "sin_armadura": 1,
-        "a_2_manos": 1,
-        "arrojadizas": 1,
-        "armas_de_asta": 2,
-        "trepar": 2,
-        "nadar": 2,
-        "acechar_esconder": 4,
-        "desarrollo_fisico": 3,
-        "percepcion": 1
-      },
-      "prob_lista_sortilegios": 3,
-      "grados_adicionales_idiomas": 3,
-      "puntos_historial": 5,
-      "idiomas":{
+    "tiradas_resistencia": {
+      "esencia": 0,
+      "canalizacion": 0,
+      "veneno": 0,
+      "enfermedad": 0
+    },
+    "habilidades": {
+      "sin_armadura": 1,
+      "a_2_manos": 1,
+      "arrojadizas": 1,
+      "armas_de_asta": 2,
+      "trepar": 2,
+      "nadar": 2,
+      "acechar_esconder": 4,
+      "desarrollo_fisico": 3,
+      "percepcion": 1
+    },
+    "prob_lista_sortilegios": 3,
+    "grados_adicionales_idiomas": 3,
+    "puntos_historial": 5,
+    "idiomas": {
       "atliduk": 5,
       "waildyth": 5,
       "nahaiduk": 5,
       "oestron": 5
     }
+  },
+  "numenoreano_negro": {
+    "caracteristicas": {
+      "fue": 5,
+      "agi": 0,
+      "con": 0,
+      "inte": 0,
+      "intu": 0,
+      "pre": 0
     },
-    "numenoreano_negro": {
-      "caracteristicas": {
-        "fue": 5,
-        "agi": 0,
-        "con": 0,
-        "inte": 0,
-        "intu": 0,
-        "pre": 0
-      },
-      "tiradas_resistencia": {
-        "esencia": 0,
-        "canalizacion": 0,
-        "veneno": 0,
-        "enfermedad": 0
-      },
-      "habilidades": {
-        "sin_armadura": 1,
-        "cota_de_malla": 2,
-        "de_filo": 1,
-        "arrojadizas": 1,
-        "proyectiles": 1,
-        "montar": 1,
-        "nadar": 3,
-        "leer_runas": 1,
-        "usar_objetos": 1,
-        "desarrollo_fisico": 2
-      },
-      "prob_lista_sortilegios": 10,
-      "grados_adicionales_idiomas": 6,
-      "puntos_historial": 3,
-      "idiomas":{
+    "tiradas_resistencia": {
+      "esencia": 0,
+      "canalizacion": 0,
+      "veneno": 0,
+      "enfermedad": 0
+    },
+    "habilidades": {
+      "sin_armadura": 1,
+      "cota_de_malla": 2,
+      "de_filo": 1,
+      "arrojadizas": 1,
+      "proyectiles": 1,
+      "montar": 1,
+      "nadar": 3,
+      "leer_runas": 1,
+      "usar_objetos": 1,
+      "desarrollo_fisico": 2
+    },
+    "prob_lista_sortilegios": 10,
+    "grados_adicionales_idiomas": 6,
+    "puntos_historial": 3,
+    "idiomas": {
       "adunaico": 5,
       "haradaico": 5,
       "oestron": 5
     }
+  },
+  "corsario": {
+    "caracteristicas": {
+      "fue": 5,
+      "agi": 0,
+      "con": 0,
+      "inte": 0,
+      "intu": 0,
+      "pre": 0
     },
-    "corsario": {
-      "caracteristicas": {
-        "fue": 5,
-        "agi": 0,
-        "con": 0,
-        "inte": 0,
-        "intu": 0,
-        "pre": 0
-      },
-      "tiradas_resistencia": {
-        "esencia": 0,
-        "canalizacion": 0,
-        "veneno": 0,
-        "enfermedad": 0
-      },
-      "habilidades": {
-        "sin_armadura": 1,
-        "cuero_endurecido": 2,
-        "de_filo": 2,
-        "arrojadizas": 1,
-        "proyectiles": 1,
-        "nadar": 5,
-        "desarrollo_fisico": 2
-      },
-      "prob_lista_sortilegios": 5,
-      "grados_adicionales_idiomas": 5,
-      "puntos_historial": 5,
-      "idiomas":{
+    "tiradas_resistencia": {
+      "esencia": 0,
+      "canalizacion": 0,
+      "veneno": 0,
+      "enfermedad": 0
+    },
+    "habilidades": {
+      "sin_armadura": 1,
+      "cuero_endurecido": 2,
+      "de_filo": 2,
+      "arrojadizas": 1,
+      "proyectiles": 1,
+      "nadar": 5,
+      "desarrollo_fisico": 2
+    },
+    "prob_lista_sortilegios": 5,
+    "grados_adicionales_idiomas": 5,
+    "puntos_historial": 5,
+    "idiomas": {
       "adunaico": 5,
       "oestron": 5,
       "haradaico": 4
     }
+  },
+  "dorwinadan": {
+    "caracteristicas": {
+      "fue": 5,
+      "agi": 0,
+      "con": 0,
+      "inte": 0,
+      "intu": 0,
+      "pre": 0
     },
-    "dorwinadan": {
-      "caracteristicas": {
-        "fue": 5,
-        "agi": 0,
-        "con": 0,
-        "inte": 0,
-        "intu": 0,
-        "pre": 0
-      },
-      "tiradas_resistencia": {
-        "esencia": 0,
-        "canalizacion": 0,
-        "veneno": 0,
-        "enfermedad": 0
-      },
-      "habilidades": {
-        "sin_armadura": 1,
-        "cuero_endurecido": 1,
-        "contundentes": 1,
-        "arrojadizas": 1,
-        "proyectiles": 1,
-        "armas_de_asta": 1,
-        "montar": 2,
-        "nadar": 1,
-        "desarrollo_fisico": 1
-      },
-      "prob_lista_sortilegios": 10,
-      "grados_adicionales_idiomas": 5,
-      "puntos_historial": 5,
-      "idiomas":{
+    "tiradas_resistencia": {
+      "esencia": 0,
+      "canalizacion": 0,
+      "veneno": 0,
+      "enfermedad": 0
+    },
+    "habilidades": {
+      "sin_armadura": 1,
+      "cuero_endurecido": 1,
+      "contundentes": 1,
+      "arrojadizas": 1,
+      "proyectiles": 1,
+      "armas_de_asta": 1,
+      "montar": 2,
+      "nadar": 1,
+      "desarrollo_fisico": 1
+    },
+    "prob_lista_sortilegios": 10,
+    "grados_adicionales_idiomas": 5,
+    "puntos_historial": 5,
+    "idiomas": {
       "logathig": 5,
       "oestron": 5
     }
+  },
+  "dunadan": {
+    "caracteristicas": {
+      "fue": 5,
+      "agi": 0,
+      "con": 10,
+      "inte": 0,
+      "intu": 0,
+      "pre": 5
     },
-    "dunadan": {
-      "caracteristicas": {
-        "fue": 5,
-        "agi": 0,
-        "con": 10,
-        "inte": 0,
-        "intu": 0,
-        "pre": 5
-      },
-      "tiradas_resistencia": {
-        "esencia": 0,
-        "canalizacion": 0,
-        "veneno": 5,
-        "enfermedad": 5
-      },
-      "habilidades": {
-        "sin_armadura": 1,
-        "cuero_endurecido": 1,
-        "cota_de_malla": 2,
-        "de_filo": 2,
-        "a_2_manos": 1,
-        "proyectiles": 1,
-        "armas_de_asta": 1,
-        "montar": 1,
-        "nadar": 1,
-        "leer_runas": 1,
-        "usar_objetos": 1,
-        "desarrollo_fisico": 3
-      },
-      "prob_lista_sortilegios": 10,
-      "grados_adicionales_idiomas": 6,
-      "puntos_historial": 3,
-      "idiomas":{
+    "tiradas_resistencia": {
+      "esencia": 0,
+      "canalizacion": 0,
+      "veneno": 5,
+      "enfermedad": 5
+    },
+    "habilidades": {
+      "sin_armadura": 1,
+      "cuero_endurecido": 1,
+      "cota_de_malla": 2,
+      "de_filo": 2,
+      "a_2_manos": 1,
+      "proyectiles": 1,
+      "armas_de_asta": 1,
+      "montar": 1,
+      "nadar": 1,
+      "leer_runas": 1,
+      "usar_objetos": 1,
+      "desarrollo_fisico": 3
+    },
+    "prob_lista_sortilegios": 10,
+    "grados_adicionales_idiomas": 6,
+    "puntos_historial": 3,
+    "idiomas": {
       "adunaico": 4,
       "oestron": 5,
       "sindarin": 4,
       "quenya": 1
     }
+  },
+  "dunlendino": {
+    "caracteristicas": {
+      "fue": 5,
+      "agi": 0,
+      "con": 0,
+      "inte": 0,
+      "intu": 0,
+      "pre": 0
     },
-    "dunlendino": {
-      "caracteristicas": {
-        "fue": 5,
-        "agi": 0,
-        "con": 0,
-        "inte": 0,
-        "intu": 0,
-        "pre": 0
-      },
-      "tiradas_resistencia": {
-        "esencia": 0,
-        "canalizacion": 0,
-        "veneno": 0,
-        "enfermedad": 0
-      },
-      "habilidades": {
-        "sin_armadura": 1,
-        "cuero_endurecido": 1,
-        "contundentes": 1,
-        "arrojadizas": 2,
-        "proyectiles": 1,
-        "armas_de_asta": 2,
-        "trepar": 5,
-        "nadar": 1,
-        "acechar_esconder": 2,
-        "desarrollo_fisico": 3,
-        "percepcion": 1
-      },
-      "prob_lista_sortilegios": 2,
-      "grados_adicionales_idiomas": 2,
-      "puntos_historial": 4,
-      "idiomas":{
+    "tiradas_resistencia": {
+      "esencia": 0,
+      "canalizacion": 0,
+      "veneno": 0,
+      "enfermedad": 0
+    },
+    "habilidades": {
+      "sin_armadura": 1,
+      "cuero_endurecido": 1,
+      "contundentes": 1,
+      "arrojadizas": 2,
+      "proyectiles": 1,
+      "armas_de_asta": 2,
+      "trepar": 5,
+      "nadar": 1,
+      "acechar_esconder": 2,
+      "desarrollo_fisico": 3,
+      "percepcion": 1
+    },
+    "prob_lista_sortilegios": 2,
+    "grados_adicionales_idiomas": 2,
+    "puntos_historial": 4,
+    "idiomas": {
       "dunael": 5,
       "oestron": 4
     }
+  },
+  "hombre_del_este": {
+    "caracteristicas": {
+      "fue": 5,
+      "agi": 0,
+      "con": 0,
+      "inte": 0,
+      "intu": 0,
+      "pre": 0
     },
-    "hombre_del_este": {
-      "caracteristicas": {
-        "fue": 5,
-        "agi": 0,
-        "con": 0,
-        "inte": 0,
-        "intu": 0,
-        "pre": 0
-      },
-      "tiradas_resistencia": {
-        "esencia": 0,
-        "canalizacion": 0,
-        "veneno": 0,
-        "enfermedad": 0
-      },
-      "habilidades": {
-        "sin_armadura": 1,
-        "de_filo": 1,
-        "arrojadizas": 1,
-        "proyectiles": 2,
-        "armas_de_asta": 2,
-        "montar": 5,
-        "desarrollo_fisico": 2,
-        "percepcion": 1
-      },
-      "prob_lista_sortilegios": 2,
-      "grados_adicionales_idiomas": 2,
-      "puntos_historial": 4,
-      "idiomas":{
+    "tiradas_resistencia": {
+      "esencia": 0,
+      "canalizacion": 0,
+      "veneno": 0,
+      "enfermedad": 0
+    },
+    "habilidades": {
+      "sin_armadura": 1,
+      "de_filo": 1,
+      "arrojadizas": 1,
+      "proyectiles": 2,
+      "armas_de_asta": 2,
+      "montar": 5,
+      "desarrollo_fisico": 2,
+      "percepcion": 1
+    },
+    "prob_lista_sortilegios": 2,
+    "grados_adicionales_idiomas": 2,
+    "puntos_historial": 4,
+    "idiomas": {
       "logathig": 5,
       "oestron": 2
     }
+  },
+  "haradan": {
+    "caracteristicas": {
+      "fue": 5,
+      "agi": 0,
+      "con": 0,
+      "inte": 0,
+      "intu": 0,
+      "pre": 0
     },
-    "haradan": {
-      "caracteristicas": {
-        "fue": 5,
-        "agi": 0,
-        "con": 0,
-        "inte": 0,
-        "intu": 0,
-        "pre": 0
-      },
-      "tiradas_resistencia": {
-        "esencia": 0,
-        "canalizacion": 0,
-        "veneno": 0,
-        "enfermedad": 0
-      },
-      "habilidades": {
-        "sin_armadura": 1,
-        "cuero": 1,
-        "de_filo": 1,
-        "arrojadizas": 1,
-        "armas_de_asta": 2,
-        "montar": 7,
-        "desarrollo_fisico": 2,
-        "percepcion": 1
-      },
-      "prob_lista_sortilegios": 2,
-      "grados_adicionales_idiomas": 3,
-      "puntos_historial": 5,
-      "idiomas":{
+    "tiradas_resistencia": {
+      "esencia": 0,
+      "canalizacion": 0,
+      "veneno": 0,
+      "enfermedad": 0
+    },
+    "habilidades": {
+      "sin_armadura": 1,
+      "cuero": 1,
+      "de_filo": 1,
+      "arrojadizas": 1,
+      "armas_de_asta": 2,
+      "montar": 7,
+      "desarrollo_fisico": 2,
+      "percepcion": 1
+    },
+    "prob_lista_sortilegios": 2,
+    "grados_adicionales_idiomas": 3,
+    "puntos_historial": 5,
+    "idiomas": {
       "haradaico": 5,
       "oestron": 5,
       "apysaico": 4
     }
+  },
+  "lossadan": {
+    "caracteristicas": {
+      "fue": 5,
+      "agi": 0,
+      "con": 0,
+      "inte": 0,
+      "intu": 0,
+      "pre": 0
     },
-    "lossadan": {
-      "caracteristicas": {
-        "fue": 5,
-        "agi": 0,
-        "con": 0,
-        "inte": 0,
-        "intu": 0,
-        "pre": 0
-      },
-      "tiradas_resistencia": {
-        "esencia": 0,
-        "canalizacion": 0,
-        "veneno": 0,
-        "enfermedad": 0
-      },
-      "habilidades": {
-        "sin_armadura": 1,
-        "cuero": 3,
-        "arrojadizas": 3,
-        "armas_de_asta": 2,
-        "nadar": 2,
-        "acechar_esconder": 4,
-        "desarrollo_fisico": 3,
-        "percepcion": 1
-      },
-      "prob_lista_sortilegios": 5,
-      "grados_adicionales_idiomas": 1,
-      "puntos_historial": 4,
-      "idiomas":{
+    "tiradas_resistencia": {
+      "esencia": 0,
+      "canalizacion": 0,
+      "veneno": 0,
+      "enfermedad": 0
+    },
+    "habilidades": {
+      "sin_armadura": 1,
+      "cuero": 3,
+      "arrojadizas": 3,
+      "armas_de_asta": 2,
+      "nadar": 2,
+      "acechar_esconder": 4,
+      "desarrollo_fisico": 3,
+      "percepcion": 1
+    },
+    "prob_lista_sortilegios": 5,
+    "grados_adicionales_idiomas": 1,
+    "puntos_historial": 4,
+    "idiomas": {
       "labba": 5,
       "oestron": 2,
       "sindarin": 2
     }
+  },
+  "rohir": {
+    "caracteristicas": {
+      "fue": 5,
+      "agi": 0,
+      "con": 0,
+      "inte": 0,
+      "intu": 0,
+      "pre": 0
     },
-    "rohir": {
-      "caracteristicas": {
-        "fue": 5,
-        "agi": 0,
-        "con": 0,
-        "inte": 0,
-        "intu": 0,
-        "pre": 0
-      },
-      "tiradas_resistencia": {
-        "esencia": 0,
-        "canalizacion": 0,
-        "veneno": 0,
-        "enfermedad": 0
-      },
-      "habilidades": {
-        "sin_armadura": 1,
-        "cuero_endurecido": 1,
-        "cota_de_malla": 2,
-        "de_filo": 2,
-        "proyectiles": 1,
-        "armas_de_asta": 1,
-        "montar": 8,
-        "nadar": 1,
-        "desarrollo_fisico": 2,
-        "percepcion": 1
-      },
-      "prob_lista_sortilegios": 3,
-      "grados_adicionales_idiomas": 4,
-      "puntos_historial": 5,
-      "idiomas":{
+    "tiradas_resistencia": {
+      "esencia": 0,
+      "canalizacion": 0,
+      "veneno": 0,
+      "enfermedad": 0
+    },
+    "habilidades": {
+      "sin_armadura": 1,
+      "cuero_endurecido": 1,
+      "cota_de_malla": 2,
+      "de_filo": 2,
+      "proyectiles": 1,
+      "armas_de_asta": 1,
+      "montar": 8,
+      "nadar": 1,
+      "desarrollo_fisico": 2,
+      "percepcion": 1
+    },
+    "prob_lista_sortilegios": 3,
+    "grados_adicionales_idiomas": 4,
+    "puntos_historial": 5,
+    "idiomas": {
       "rohirrico": 5,
       "oestron": 5,
       "dunael": 1
     }
+  },
+  "campesino": {
+    "caracteristicas": {
+      "fue": 5,
+      "agi": 0,
+      "con": 0,
+      "inte": 0,
+      "intu": 0,
+      "pre": 0
     },
-    "campesino": {
-      "caracteristicas": {
-        "fue": 5,
-        "agi": 0,
-        "con": 0,
-        "inte": 0,
-        "intu": 0,
-        "pre": 0
-      },
-      "tiradas_resistencia": {
-        "esencia": 0,
-        "canalizacion": 0,
-        "veneno": 0,
-        "enfermedad": 0
-      },
-      "habilidades": {
-        "sin_armadura": 1,
-        "cuero": 1,
-        "cuero_endurecido": 1,
-        "cota_de_malla": 1,
-        "de_filo": 1,
-        "arrojadizas": 1,
-        "proyectiles": 1,
-        "armas_de_asta": 1,
-        "montar": 1,
-        "nadar": 1,
-        "acechar_esconder": 1,
-        "desarrollo_fisico": 2,
-        "percepcion": 1
-      },
-      "prob_lista_sortilegios": 3,
-      "grados_adicionales_idiomas": 4,
-      "puntos_historial": 5,
-      "idiomas":{
+    "tiradas_resistencia": {
+      "esencia": 0,
+      "canalizacion": 0,
+      "veneno": 0,
+      "enfermedad": 0
+    },
+    "habilidades": {
+      "sin_armadura": 1,
+      "cuero": 1,
+      "cuero_endurecido": 1,
+      "cota_de_malla": 1,
+      "de_filo": 1,
+      "arrojadizas": 1,
+      "proyectiles": 1,
+      "armas_de_asta": 1,
+      "montar": 1,
+      "nadar": 1,
+      "acechar_esconder": 1,
+      "desarrollo_fisico": 2,
+      "percepcion": 1
+    },
+    "prob_lista_sortilegios": 3,
+    "grados_adicionales_idiomas": 4,
+    "puntos_historial": 5,
+    "idiomas": {
       "oestron": 5
     }
+  },
+  "burgues": {
+    "caracteristicas": {
+      "fue": 5,
+      "agi": 0,
+      "con": 0,
+      "inte": 0,
+      "intu": 0,
+      "pre": 0
     },
-    "burgues": {
-      "caracteristicas": {
-        "fue": 5,
-        "agi": 0,
-        "con": 0,
-        "inte": 0,
-        "intu": 0,
-        "pre": 0
-      },
-      "tiradas_resistencia": {
-        "esencia": 0,
-        "canalizacion": 0,
-        "veneno": 0,
-        "enfermedad": 0
-      },
-      "habilidades": {
-        "sin_armadura": 1,
-        "de_filo": 1,
-        "proyectiles": 1,
-        "nadar": 1,
-        "leer_runas": 1,
-        "usar_objetos": 1,
-        "desarrollo_fisico": 1,
-        "percepcion": 1
-      },
-      "prob_lista_sortilegios": 15,
-      "grados_adicionales_idiomas": 5,
-      "puntos_historial": 5,
-      "idiomas":{
+    "tiradas_resistencia": {
+      "esencia": 0,
+      "canalizacion": 0,
+      "veneno": 0,
+      "enfermedad": 0
+    },
+    "habilidades": {
+      "sin_armadura": 1,
+      "de_filo": 1,
+      "proyectiles": 1,
+      "nadar": 1,
+      "leer_runas": 1,
+      "usar_objetos": 1,
+      "desarrollo_fisico": 1,
+      "percepcion": 1
+    },
+    "prob_lista_sortilegios": 15,
+    "grados_adicionales_idiomas": 5,
+    "puntos_historial": 5,
+    "idiomas": {
       "oestron": 5
     }
+  },
+  "variag": {
+    "caracteristicas": {
+      "fue": 5,
+      "agi": 0,
+      "con": 0,
+      "inte": 0,
+      "intu": 0,
+      "pre": 0
     },
-    "variag": {
-      "caracteristicas": {
-        "fue": 5,
-        "agi": 0,
-        "con": 0,
-        "inte": 0,
-        "intu": 0,
-        "pre": 0
-      },
-      "tiradas_resistencia": {
-        "esencia": 0,
-        "canalizacion": 0,
-        "veneno": 0,
-        "enfermedad": 0
-      },
-      "habilidades": {
-        "sin_armadura": 1,
-        "cuero": 1,
-        "de_filo": 2,
-        "arrojadizas": 1,
-        "proyectiles": 1,
-        "armas_de_asta": 1,
-        "montar": 4,
-        "acechar_esconder": 1,
-        "desarrollo_fisico": 2,
-        "percepcion": 1
-      },
-      "prob_lista_sortilegios": 5,
-      "grados_adicionales_idiomas": 3,
-      "puntos_historial": 4,
-      "idiomas":{
+    "tiradas_resistencia": {
+      "esencia": 0,
+      "canalizacion": 0,
+      "veneno": 0,
+      "enfermedad": 0
+    },
+    "habilidades": {
+      "sin_armadura": 1,
+      "cuero": 1,
+      "de_filo": 2,
+      "arrojadizas": 1,
+      "proyectiles": 1,
+      "armas_de_asta": 1,
+      "montar": 4,
+      "acechar_esconder": 1,
+      "desarrollo_fisico": 2,
+      "percepcion": 1
+    },
+    "prob_lista_sortilegios": 5,
+    "grados_adicionales_idiomas": 3,
+    "puntos_historial": 4,
+    "idiomas": {
       "varadja": 5,
       "haradaico": 3,
       "oestron": 2
     }
+  },
+  "hombre_de_los_bosques": {
+    "caracteristicas": {
+      "fue": 5,
+      "agi": 0,
+      "con": 0,
+      "inte": 0,
+      "intu": 0,
+      "pre": 0
     },
-    "hombre_de_los_bosques": {
-      "caracteristicas": {
-        "fue": 5,
-        "agi": 0,
-        "con": 0,
-        "inte": 0,
-        "intu": 0,
-        "pre": 0
-      },
-      "tiradas_resistencia": {
-        "esencia": 0,
-        "canalizacion": 0,
-        "veneno": 0,
-        "enfermedad": 0
-      },
-      "habilidades": {
-        "sin_armadura": 1,
-        "cuero": 1,
-        "de_filo": 1,
-        "arrojadizas": 1,
-        "proyectiles": 1,
-        "armas_de_asta": 1,
-        "trepar": 3,
-        "nadar": 1,
-        "acechar_esconder": 4,
-        "desarrollo_fisico": 2,
-        "percepcion": 1
-      },
-      "prob_lista_sortilegios": 3,
-      "grados_adicionales_idiomas": 2,
-      "puntos_historial": 5,
-      "idiomas":{
+    "tiradas_resistencia": {
+      "esencia": 0,
+      "canalizacion": 0,
+      "veneno": 0,
+      "enfermedad": 0
+    },
+    "habilidades": {
+      "sin_armadura": 1,
+      "cuero": 1,
+      "de_filo": 1,
+      "arrojadizas": 1,
+      "proyectiles": 1,
+      "armas_de_asta": 1,
+      "trepar": 3,
+      "nadar": 1,
+      "acechar_esconder": 4,
+      "desarrollo_fisico": 2,
+      "percepcion": 1
+    },
+    "prob_lista_sortilegios": 3,
+    "grados_adicionales_idiomas": 2,
+    "puntos_historial": 5,
+    "idiomas": {
       "nahaiduk": 5,
       "oestron": 2,
       "sindarin": 2
     }
-    }
+  },
+  "wose": {
+    "caracteristicas": {
+      "fue": 0,
+      "agi": 0,
+      "con": 5,
+      "inte": 0,
+      "intu": 0,
+      "pre": -5
     },
-        "wose": {
-        "caracteristicas": {
-        "fue": 0,
-        "agi": 0,
-        "con": 5,
-        "inte": 0,
-        "intu": 0,
-        "pre": -5
-      },
-      "tiradas_resistencia": {
-        "esencia": 20,
-        "canalizacion": 0,
-        "veneno": 0,
-        "enfermedad": 0
-      },
-      "habilidades": {
-        "sin_armadura": 1,
-        "cuero": 3,
-        "de_filo": 2,
-        "arrojadizas": 4,
-        "armas_de_asta": 1,
-        "trepar": 3,
-        "nadar": 2,
-        "emboscar": 2,
-        "acechar_esconder": 4,
-        "desarrollo_fisico": 3,
-        "percepcion": 1
-      },
-      "prob_lista_sortilegios": 5,
-      "grados_adicionales_idiomas": 2,
-      "puntos_historial": 5,
-      "idiomas":{
+    "tiradas_resistencia": {
+      "esencia": 20,
+      "canalizacion": 0,
+      "veneno": 0,
+      "enfermedad": 0
+    },
+    "habilidades": {
+      "sin_armadura": 1,
+      "cuero": 3,
+      "de_filo": 2,
+      "arrojadizas": 4,
+      "armas_de_asta": 1,
+      "trepar": 3,
+      "nadar": 2,
+      "emboscar": 2,
+      "acechar_esconder": 4,
+      "desarrollo_fisico": 3,
+      "percepcion": 1
+    },
+    "prob_lista_sortilegios": 5,
+    "grados_adicionales_idiomas": 2,
+    "puntos_historial": 5,
+    "idiomas": {
       "pukael": 5,
       "dunael": 2,
       "oestron": 2
-        }
+    }
+  },
+  "orco": {
+    "caracteristicas": {
+      "fue": 5,
+      "agi": -5,
+      "con": 15,
+      "inte": -10,
+      "intu": -10,
+      "pre": -10
     },
-    "orco": {
-      "caracteristicas": {
-        "fue": 5,
-        "agi": -5,
-        "con": 15,
-        "inte": -10,
-        "intu": -10,
-        "pre": -10
-      },
-      "tiradas_resistencia": {
-        "esencia": 0,
-        "canalizacion": 0,
-        "veneno": 20,
-        "enfermedad": 5
-      },
-      "habilidades": {
-        "sin_armadura": 1,
-        "cuero": 1,
-        "cuero_endurecido": 3,
-        "cota_de_malla": 2,
-        "contundentes": 3,
-        "arrojadizas": 1,
-        "armas_de_asta": 1,
-        "trepar": 1,
-        "emboscar": 1,
-        "desarrollo_fisico": 2
-      },
-      "prob_lista_sortilegios": 0,
-      "grados_adicionales_idiomas": 2,
-      "puntos_historial": 2,
-      "idiomas":{
+    "tiradas_resistencia": {
+      "esencia": 0,
+      "canalizacion": 0,
+      "veneno": 20,
+      "enfermedad": 5
+    },
+    "habilidades": {
+      "sin_armadura": 1,
+      "cuero": 1,
+      "cuero_endurecido": 3,
+      "cota_de_malla": 2,
+      "contundentes": 3,
+      "arrojadizas": 1,
+      "armas_de_asta": 1,
+      "trepar": 1,
+      "emboscar": 1,
+      "desarrollo_fisico": 2
+    },
+    "prob_lista_sortilegios": 0,
+    "grados_adicionales_idiomas": 2,
+    "puntos_historial": 2,
+    "idiomas": {
       "orco": 5,
       "oestron": 3
     }
+  },
+  "uruk_hai": {
+    "caracteristicas": {
+      "fue": 10,
+      "agi": 0,
+      "con": 20,
+      "inte": 0,
+      "intu": -5,
+      "pre": -10
     },
-    "uruk_hai": {
-      "caracteristicas": {
-        "fue": 10,
-        "agi": 0,
-        "con": 20,
-        "inte": 0,
-        "intu": -5,
-        "pre": -10
-      },
-      "tiradas_resistencia": {
-        "esencia": 0,
-        "canalizacion": 0,
-        "veneno": 20,
-        "enfermedad": 5
-      },
-      "habilidades": {
-        "sin_armadura": 1,
-        "cuero": 1,
-        "cuero_endurecido": 3,
-        "cota_de_malla": 3,
-        "de_filo": 4,
-        "contundentes": 1,
-        "a_2_manos": 1,
-        "arrojadizas": 1,
-        "proyectiles": 1,
-        "armas_de_asta": 1,
-        "trepar": 1,
-        "montar": 1,
-        "emboscar": 1,
-        "desarrollo_fisico": 3,
-        "percepcion": 1
-      },
-      "prob_lista_sortilegios": 0,
-      "grados_adicionales_idiomas": 2,
-      "puntos_historial": 2,
-      "idiomas":{
+    "tiradas_resistencia": {
+      "esencia": 0,
+      "canalizacion": 0,
+      "veneno": 20,
+      "enfermedad": 5
+    },
+    "habilidades": {
+      "sin_armadura": 1,
+      "cuero": 1,
+      "cuero_endurecido": 3,
+      "cota_de_malla": 3,
+      "de_filo": 4,
+      "contundentes": 1,
+      "a_2_manos": 1,
+      "arrojadizas": 1,
+      "proyectiles": 1,
+      "armas_de_asta": 1,
+      "trepar": 1,
+      "montar": 1,
+      "emboscar": 1,
+      "desarrollo_fisico": 3,
+      "percepcion": 1
+    },
+    "prob_lista_sortilegios": 0,
+    "grados_adicionales_idiomas": 2,
+    "puntos_historial": 2,
+    "idiomas": {
       "lengua_negra": 5,
       "oestron": 4,
       "orco": 4
     }
+  },
+  "medio_orco": {
+    "caracteristicas": {
+      "fue": 5,
+      "agi": 0,
+      "con": 5,
+      "inte": 0,
+      "intu": 0,
+      "pre": -5
     },
-    "medio_orco": {
-      "caracteristicas": {
-        "fue": 5,
-        "agi": 0,
-        "con": 5,
-        "inte": 0,
-        "intu": 0,
-        "pre": -5
-      },
-      "tiradas_resistencia": {
-        "esencia": 0,
-        "canalizacion": 0,
-        "veneno": 10,
-        "enfermedad": 0
-      },
-      "habilidades": {
-        "sin_armadura": 1,
-        "cuero": 1,
-        "cuero_endurecido": 3,
-        "cota_de_malla": 1,
-        "contundentes": 3,
-        "arrojadizas": 1,
-        "proyectiles": 1,
-        "trepar": 1,
-        "emboscar": 1,
-        "desarrollo_fisico": 2
-      },
-      "prob_lista_sortilegios": 0,
-      "grados_adicionales_idiomas": 2,
-      "puntos_historial": 3,
-      "idiomas":{
+    "tiradas_resistencia": {
+      "esencia": 0,
+      "canalizacion": 0,
+      "veneno": 10,
+      "enfermedad": 0
+    },
+    "habilidades": {
+      "sin_armadura": 1,
+      "cuero": 1,
+      "cuero_endurecido": 3,
+      "cota_de_malla": 1,
+      "contundentes": 3,
+      "arrojadizas": 1,
+      "proyectiles": 1,
+      "trepar": 1,
+      "emboscar": 1,
+      "desarrollo_fisico": 2
+    },
+    "prob_lista_sortilegios": 0,
+    "grados_adicionales_idiomas": 2,
+    "puntos_historial": 3,
+    "idiomas": {
       "oestron": 5,
       "orco": 3,
       "lengua_negra": 2
     }
+  },
+  "troll": {
+    "caracteristicas": {
+      "fue": 15,
+      "agi": -10,
+      "con": 15,
+      "inte": -15,
+      "intu": -15,
+      "pre": -10
     },
-    "troll": {
-      "caracteristicas": {
-        "fue": 15,
-        "agi": -10,
-        "con": 15,
-        "inte": -15,
-        "intu": -15,
-        "pre": -10
-      },
-      "tiradas_resistencia": {
-        "esencia": 0,
-        "canalizacion": 0,
-        "veneno": 30,
-        "enfermedad": 10
-      },
-      "habilidades": {
-        "sin_armadura": 1,
-        "a_2_manos": 3,
-        "arrojadizas": 1,
-        "trepar": 1,
-        "desarrollo_fisico": 5
-      },
-      "prob_lista_sortilegios": 0,
-      "grados_adicionales_idiomas": 2,
-      "puntos_historial": 1,
-      "idiomas":{
+    "tiradas_resistencia": {
+      "esencia": 0,
+      "canalizacion": 0,
+      "veneno": 30,
+      "enfermedad": 10
+    },
+    "habilidades": {
+      "sin_armadura": 1,
+      "a_2_manos": 3,
+      "arrojadizas": 1,
+      "trepar": 1,
+      "desarrollo_fisico": 5
+    },
+    "prob_lista_sortilegios": 0,
+    "grados_adicionales_idiomas": 2,
+    "puntos_historial": 1,
+    "idiomas": {
       "oestron": 4
     }
+  },
+  "olog_hai": {
+    "caracteristicas": {
+      "fue": 20,
+      "agi": -5,
+      "con": 15,
+      "inte": -5,
+      "intu": -10,
+      "pre": -10
     },
-    "olog_hai": {
-      "caracteristicas": {
-        "fue": 20,
-        "agi": -5,
-        "con": 15,
-        "inte": -5,
-        "intu": -10,
-        "pre": -10
-      },
-      "tiradas_resistencia": {
-        "esencia": 0,
-        "canalizacion": 0,
-        "veneno": 20,
-        "enfermedad": 10
-      },
-      "habilidades": {
-        "sin_armadura": 1,
-        "a_2_manos": 5,
-        "arrojadizas": 2,
-        "trepar": 1,
-        "desarrollo_fisico": 5,
-        "percepcion": 1
-      },
-      "prob_lista_sortilegios": 0,
-      "grados_adicionales_idiomas": 2,
-      "puntos_historial": 1,
-      "idiomas":{
+    "tiradas_resistencia": {
+      "esencia": 0,
+      "canalizacion": 0,
+      "veneno": 20,
+      "enfermedad": 10
+    },
+    "habilidades": {
+      "sin_armadura": 1,
+      "a_2_manos": 5,
+      "arrojadizas": 2,
+      "trepar": 1,
+      "desarrollo_fisico": 5,
+      "percepcion": 1
+    },
+    "prob_lista_sortilegios": 0,
+    "grados_adicionales_idiomas": 2,
+    "puntos_historial": 1,
+    "idiomas": {
       "lengua_negra": 5,
       "oestron": 3
     }
+  },
+  "medio_troll": {
+    "caracteristicas": {
+      "fue": 10,
+      "agi": -5,
+      "con": 10,
+      "inte": -5,
+      "intu": -5,
+      "pre": -5
     },
-    "medio_troll": {
-      "caracteristicas": {
-        "fue": 10,
-        "agi": -5,
-        "con": 10,
-        "inte": -5,
-        "intu": -5,
-        "pre": -5
-      },
-      "tiradas_resistencia": {
-        "esencia": 0,
-        "canalizacion": 0,
-        "veneno": 15,
-        "enfermedad": 5
-      },
-      "habilidades": {
-        "sin_armadura": 1,
-        "cuero": 1,
-        "cuero_endurecido": 2,
-        "cota_de_malla": 3,
-        "a_2_manos": 4,
-        "arrojadizas": 2,
-        "trepar": 1,
-        "desarrollo_fisico": 4
-      },
-      "prob_lista_sortilegios": 0,
-      "grados_adicionales_idiomas": 2,
-      "puntos_historial": 2,
-      "idiomas":{
+    "tiradas_resistencia": {
+      "esencia": 0,
+      "canalizacion": 0,
+      "veneno": 15,
+      "enfermedad": 5
+    },
+    "habilidades": {
+      "sin_armadura": 1,
+      "cuero": 1,
+      "cuero_endurecido": 2,
+      "cota_de_malla": 3,
+      "a_2_manos": 4,
+      "arrojadizas": 2,
+      "trepar": 1,
+      "desarrollo_fisico": 4
+    },
+    "prob_lista_sortilegios": 0,
+    "grados_adicionales_idiomas": 2,
+    "puntos_historial": 2,
+    "idiomas": {
       "lengua_negra": 5,
       "oestron": 3
-    }
     }
   }
+}

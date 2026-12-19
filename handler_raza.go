@@ -1,0 +1,41 @@
+package main
+
+import (
+	"fmt"
+)
+
+func (cfg *apiConfig) imprimirRazas() {
+	fmt.Println("Raza Enana:")
+	fmt.Printf("Enano:\n %v\n", cfg.reglasRaza["enano"])
+	fmt.Printf("Umli:\n %v\n", cfg.reglasRaza["umli"])
+	fmt.Println("Raza Elfos:")
+	fmt.Printf("Noldor:\n %v\n", cfg.reglasRaza["noldor"])
+	fmt.Printf("Sindar:\n %v\n", cfg.reglasRaza["sindar"])
+	fmt.Printf("Silvano:\n %v\n", cfg.reglasRaza["silvano"])
+	fmt.Printf("Medio Elfo:\n %v\n", cfg.reglasRaza["medio_elfo"])
+	fmt.Println("Raza Otros:")
+	fmt.Printf("Hobbit:\n %v\n", cfg.reglasRaza["hobbit"])
+	fmt.Printf("Wose:\n %v\n", cfg.reglasRaza["wose"])
+	fmt.Println("Humanos:")
+	fmt.Printf("Beornida:\n %v\n", cfg.reglasRaza["beornida"])
+	fmt.Printf("Numeroneano Negro:\n %v\n", cfg.reglasRaza["numeroneano_negro"])
+	fmt.Printf("Corsario:\n %v\n", cfg.reglasRaza["corsario"])
+	fmt.Printf("Dorwinadan:\n %v\n", cfg.reglasRaza["dorwinadan"])
+	fmt.Printf("Dunadan:\n %v\n", cfg.reglasRaza["dunadan"])
+	fmt.Printf("Dunlendino:\n %v\n", cfg.reglasRaza["dunlendino"])
+	fmt.Printf("Hombre del Este:\n %v\n", cfg.reglasRaza["hombre_del_este"])
+	fmt.Printf("Haradan:\n %v\n", cfg.reglasRaza["haradan"])
+	fmt.Printf("Lossadan:\n %v\n", cfg.reglasRaza["lossadan"])
+	fmt.Printf("Rohirim:\n %v\n", cfg.reglasRaza["rohir"])
+	fmt.Printf("Campesino:\n %v\n", cfg.reglasRaza["campesino"])
+	fmt.Printf("Burgues:\n %v\n", cfg.reglasRaza["burgues"])
+	fmt.Printf("Variag:\n %v\n", cfg.reglasRaza["variag"])
+	fmt.Printf("Hombres de los Bosques:\n %v\n", cfg.reglasRaza["hombre_de_los_bosques"])
+	fmt.Println("Fuerzas de Sauron:")
+	fmt.Printf("Orco:\n %v\n", cfg.reglasRaza["orco"])
+	fmt.Printf("Medio Orco:\n %v\n", cfg.reglasRaza["medio_orco"])
+	fmt.Printf("Troll:\n %v\n", cfg.reglasRaza["troll"])
+	fmt.Printf("Medio Troll:\n %v\n", cfg.reglasRaza["medio_troll"])
+	fmt.Printf("Uruk Hai:\n %v\n", cfg.reglasRaza["uruk_hai"])
+	fmt.Printf("Olog Hai:\n %v\n", cfg.reglasRaza["olog_hai"])
+}

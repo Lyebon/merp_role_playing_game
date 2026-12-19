@@ -5,7 +5,7 @@ type Profesiones struct {
 	Explorador EstructuraBasicaProfesion `json:"explorador"`
 	Montaraz   EstructuraBasicaProfesion `json:"montaraz"`
 	Mago       EstructuraBasicaProfesion `json:"mago"`
-	Animiste   EstructuraBasicaProfesion `json:"animista"`
+	Animista   EstructuraBasicaProfesion `json:"animista"`
 	Bardo      EstructuraBasicaProfesion `json:"bardo"`
 }
 type BonificadorNivel struct {

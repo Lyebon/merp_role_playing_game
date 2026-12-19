@@ -20,19 +20,20 @@ func lector[T any](path string) (T, error) {
 	var glosario T
 	home, err := getRuleFilePath(path)
 	if err != nil {
-		return glosario, fmt.Errorf("error: archivo no encontrado %v", err)
+		return glosario, fmt.Errorf("error: direccion no encontrado %w", err)
 	}
 
 	file, err := os.Open(home)
 	if err != nil {
-		return glosario, fmt.Errorf("error: archivo no encontrado %v", err)
+		return glosario, fmt.Errorf("error: archivo no encontrado %w", err)
 	}
 	defer file.Close()
 
 	decode := json.NewDecoder(file)
+	decode.DisallowUnknownFields()
 	err = decode.Decode(&glosario)
 	if err != nil {
-		return glosario, fmt.Errorf("error: archivo no decodificado %v", err)
+		return glosario, fmt.Errorf("error: archivo no decodificado %w", err)
 	}
 
 	return glosario, err
