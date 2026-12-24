@@ -2,10 +2,10 @@ package manual
 
 import merp "github.com/Lyebon/merp_role_playing_game/internal/manual/merp"
 
-func CargadorTablaBonifCar() ([]merp.TablaBonifCar, error) {
-	infoCargada, err := lector[[]merp.TablaBonifCar]("bonificador_caracteristicas.json")
+func CargadorTablaBonifCar() (merp.TablaBonifCar, error) {
+	infoCargada, err := lector[merp.TablaBonifCar]("bonificador_caracteristicas.json")
 	if err != nil {
-		return []merp.TablaBonifCar{}, err
+		return merp.TablaBonifCar{}, err
 	}
 	return infoCargada, nil
 }
