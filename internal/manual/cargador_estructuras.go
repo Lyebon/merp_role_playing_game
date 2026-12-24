@@ -17,11 +17,3 @@ func CargadorProfesion() (merp.Profesiones, error) {
 	}
 	return infoCargada, nil
 }
-
-func CargadorTablaBonifCar() ([]merp.TablaBonifCar, error) {
-	infoCargada, err := lector[[]merp.TablaBonifCar]("bonificador_caracteristicas.json")
-	if err != nil {
-		return []merp.TablaBonifCar{}, err
-	}
-	return infoCargada, nil
-}

@@ -68,11 +68,11 @@ type Idiomas struct {
 }
 
 type EstructuraBasicaRaza struct {
-	Caracteristicas          `json:"caracteristicas"`
-	TiradasResistencia       `json:"tiradas_resistencia"`
-	Habilidades              `json:"habilidades"`
-	ProbListaSortilegios     int `json:"prob_lista_sortilegios"`
-	GradosAdicionalesIdiomas int `json:"grados_adicionales_idiomas"`
-	PuntosHistorial          int `json:"puntos_historial"`
-	Idiomas                  `json:"idiomas"`
+	Caracteristicas          Caracteristicas    `json:"caracteristicas"`
+	TiradasResistencia       TiradasResistencia `json:"tiradas_resistencia"`
+	Habilidades              Habilidades        `json:"habilidades"`
+	ProbListaSortilegios     int                `json:"prob_lista_sortilegios"`
+	GradosAdicionalesIdiomas int                `json:"grados_adicionales_idiomas"`
+	PuntosHistorial          int                `json:"puntos_historial"`
+	Idiomas                  Idiomas            `json:"idiomas"`
 }
