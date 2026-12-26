@@ -10,10 +10,10 @@ func CargadorRaza() (map[string]merp.EstructuraBasicaRaza, error) {
 	return infoCargada, nil
 }
 
-func CargadorProfesion() (merp.Profesiones, error) {
-	infoCargada, err := lector[merp.Profesiones]("profesion.json")
+func CargadorProfesion() (map[string]merp.EstructuraBasicaProfesion, error) {
+	infoCargada, err := lector[map[string]merp.EstructuraBasicaProfesion]("profesion.json")
 	if err != nil {
-		return merp.Profesiones{}, err
+		return map[string]merp.EstructuraBasicaProfesion{}, err
 	}
 	return infoCargada, nil
 }

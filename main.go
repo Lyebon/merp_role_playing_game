@@ -1,6 +1,7 @@
 package main
 
 import (
+	"fmt"
 	"log"
 )
 
@@ -12,4 +13,6 @@ func main() {
 	}
 
 	cfg.imprimirRazas()
+	fmt.Println()
+	cfg.imprimirProfesiones()
 }

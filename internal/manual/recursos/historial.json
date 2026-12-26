@@ -18,10 +18,7 @@
       "id": "bonif_habilidad_primaria",
       "descripcion": "Bonificación especial de +5 a una habilidad primaria cualquiera.",
       "efecto": {
-        "bonificacion": 5,
-        "aplica_a": [
-          "habilidad_primaria"
-        ]
+        "habilidad_primaria": 5
       }
     },
     {
@@ -30,10 +27,7 @@
       "id": "bonif_habilidad_secundaria",
       "descripcion": "Bonificación especial de +15 a una habilidad secundaria.",
       "efecto": {
-        "bonificacion": 15,
-        "aplica_a": [
-          "habilidad_secundaria"
-        ]
+        "habilidad_secundaria": 15
       }
     },
     {
@@ -42,10 +36,7 @@
       "id": "empatia_animal",
       "descripcion": "Empatía con una especie animal: se comienza con una mascota o leal acompañante de esa especie (halcón, azor, comadreja, gato, perro, caballo, etc.). Cualquier maniobra con o sobre un animal de esa especie recibe una bonificación especial de +25.",
       "efecto": {
-        "bonificacion": 25,
-        "aplica_a": [
-          "maniobras_con_animal"
-        ]
+        "maniobras_con_animal": 25
       }
     },
     {
@@ -54,7 +45,7 @@
       "id": "infravision",
       "descripcion": "Infravisión: ver fuentes de calor en la oscuridad, hasta 30 metros (alternativamente, mejorar otro sentido de manera parecida).",
       "efecto": {
-        "alcance_metros": 30
+        "infravision": 30
       }
     },
     {
@@ -63,10 +54,7 @@
       "id": "resistencia",
       "descripcion": "Bonificación especial de +10 a las tiradas de resistencia contra algún tipo de adversidad, normalmente sortilegios de Esencia, de Canalización, venenos o enfermedades.",
       "efecto": {
-        "bonificacion": 10,
-        "aplica_a": [
-          "tirada_resistencia"
-        ]
+        "tirada_resistencia":10
       }
     },
     {
@@ -75,8 +63,7 @@
       "id": "eficacia_sortilegios",
       "descripcion": "Se comienza con una lista de sortilegios extra (solo se puede obtener una vez). El tipo de sortilegios sigue limitado por profesión y raza.",
       "efecto": {
-        "listas_extra": 1,
-        "unica_vez": true
+        "listas_extra": 1
       }
     },
     {
@@ -85,10 +72,7 @@
       "id": "aptitud_maniobras_movimiento",
       "descripcion": "Bonificación especial de +10 a todas las maniobras de movimiento.",
       "efecto": {
-        "bonificacion": 10,
-        "aplica_a": [
-          "maniobras_movimiento"
-        ]
+        "maniobras_movimiento": 10
       }
     },
     {
@@ -97,11 +81,8 @@
       "id": "muy_observador",
       "descripcion": "Bonificación especial de +10 a la percepción y rastrear.",
       "efecto": {
-        "bonificacion": 10,
-        "aplica_a": [
-          "percepcion",
-          "rastrear"
-        ]
+        "percepcion": 10,
+        "rastrear": 10
       }
     },
     {
@@ -120,11 +101,8 @@
       "id": "carismatico",
       "descripcion": "+10 al liderazgo e influencia.",
       "efecto": {
-        "bonificacion": 10,
-        "aplica_a": [
-          "liderazgo",
-          "influencia"
-        ]
+          "liderazgo":10,
+          "influencia":10
       }
     },
     {
@@ -133,10 +111,7 @@
       "id": "resistencia_dolor",
       "descripcion": "+3 a cada tirada de D10 para puntos de vida debidos al desarrollo físico como habilidad.",
       "efecto": {
-        "bonificacion_por_tirada_d10": 3,
-        "aplica_a": [
-          "puntos_vida_desarrollo_fisico"
-        ]
+        "puntos_vida_desarrollo_fisico": 3
       }
     }
   ],

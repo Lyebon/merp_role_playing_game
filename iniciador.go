@@ -7,7 +7,7 @@ import (
 
 type Config struct {
 	reglasRaza      map[string]merp.EstructuraBasicaRaza
-	reglasProfesion merp.Profesiones
+	reglasProfesion map[string]merp.EstructuraBasicaProfesion
 	tablasBonifCar  merp.TablaBonifCar
 	tablasHistorial merp.TablaHistorial
 	tablaRaza       merp.TablaRaza

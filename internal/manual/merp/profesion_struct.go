@@ -1,13 +1,5 @@
 package merp
 
-type Profesiones struct {
-	Guerrero   EstructuraBasicaProfesion `json:"guerrero"`
-	Explorador EstructuraBasicaProfesion `json:"explorador"`
-	Montaraz   EstructuraBasicaProfesion `json:"montaraz"`
-	Mago       EstructuraBasicaProfesion `json:"mago"`
-	Animista   EstructuraBasicaProfesion `json:"animista"`
-	Bardo      EstructuraBasicaProfesion `json:"bardo"`
-}
 type BonificadorNivel struct {
 	MovimientoManiobra     int `json:"movimiento_maniobra"`
 	HabilidadesArmas       int `json:"habilidades_armas"`

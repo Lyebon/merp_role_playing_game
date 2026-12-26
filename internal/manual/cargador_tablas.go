@@ -19,7 +19,7 @@ func CargadorTablaHistorial() (merp.TablaHistorial, error) {
 }
 
 func CargadorTablaRaza() (merp.TablaRaza, error) {
-	infoCargada, err := lector[merp.TablaRaza]("historial.json")
+	infoCargada, err := lector[merp.TablaRaza]("tabla_razas.json")
 	if err != nil {
 		return merp.TablaRaza{}, err
 	}
