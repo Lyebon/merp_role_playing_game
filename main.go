@@ -3,16 +3,30 @@ package main
 import (
 	"fmt"
 	"log"
+
+	"github.com/Lyebon/merp_role_playing_game/internal/manual/merp"
 )
 
-func main() {
-	cfg, err := iniciador()
+type config struct {
+	reglasRaza      map[string]merp.EstructuraBasicaRaza
+	reglasProfesion map[string]merp.EstructuraBasicaProfesion
+	tablasBonifCar  merp.TablaBonifCar
+	tablasHistorial merp.TablaHistorial
+	tablaRaza       merp.TablaRaza
+	listaComandos   map[string]cliComando
+}
 
+func main() {
+	fmt.Println("=========================================")
+	fmt.Println("Bienvenidos al creador de personajes MERP")
+	fmt.Println("=========================================")
+	cfg, err := iniciador()
 	if err != nil {
 		log.Fatalf("Las tablas o reglas no pudieron cargarse %v", err)
 	}
-
-	cfg.imprimirRazas()
+	fmt.Println("Tablas, reglas y comandos cargados")
 	fmt.Println()
-	cfg.imprimirProfesiones()
+
+	comandoAyuda(cfg, "help")
+	repl(cfg)
 }

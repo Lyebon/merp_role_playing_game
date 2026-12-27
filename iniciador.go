@@ -2,19 +2,10 @@ package main
 
 import (
 	"github.com/Lyebon/merp_role_playing_game/internal/manual"
-	"github.com/Lyebon/merp_role_playing_game/internal/manual/merp"
 )
 
-type Config struct {
-	reglasRaza      map[string]merp.EstructuraBasicaRaza
-	reglasProfesion map[string]merp.EstructuraBasicaProfesion
-	tablasBonifCar  merp.TablaBonifCar
-	tablasHistorial merp.TablaHistorial
-	tablaRaza       merp.TablaRaza
-}
-
-func iniciador() (*Config, error) {
-	cfg := &Config{}
+func iniciador() (*config, error) {
+	cfg := &config{}
 	rza, err := manual.CargadorRaza()
 	if err != nil {
 		return cfg, err
@@ -40,6 +31,7 @@ func iniciador() (*Config, error) {
 		return cfg, err
 	}
 
+	cfg.listaComandos = getComandos()
 	cfg.reglasRaza = rza
 	cfg.reglasProfesion = pfsn
 	cfg.tablasBonifCar = tbc

@@ -4,7 +4,7 @@ import (
 	"fmt"
 )
 
-func (cfg *Config) imprimirRazas() {
+func (cfg *config) imprimirRazas() {
 	fmt.Println("Raza Enana:")
 	fmt.Printf("Enano:\n %v\n", cfg.reglasRaza["enano"])
 	fmt.Printf("Umli:\n %v\n", cfg.reglasRaza["umli"])

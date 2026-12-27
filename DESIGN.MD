@@ -18,7 +18,7 @@ Fuera de la v1: combate, chequeos de habilidad, estado de partida, API, `borrar`
 
 Pasos, en orden:
 
-1. **Nombre.** Obligatorio, también en random.
+1. **Nombre.** Obligatorio.
 2. **Raza.** El usuario elige un número del menú.
 3. **Profesión.** Ídem.
 4. **Características.** Se tiran 6 valores. Se puede volver a pedir la tirada sin límite. Luego:

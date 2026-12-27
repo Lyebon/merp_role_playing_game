@@ -4,7 +4,7 @@ import (
 	"fmt"
 )
 
-func (cfg *Config) imprimirProfesiones() {
+func (cfg *config) imprimirProfesiones() {
 	fmt.Printf("Guerrero:\n %v\n", cfg.reglasProfesion["guerrero"])
 	fmt.Printf("Explorador:\n %v\n", cfg.reglasProfesion["explorador"])
 	fmt.Printf("Mago:\n %v\n", cfg.reglasProfesion["mago"])
