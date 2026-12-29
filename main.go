@@ -8,12 +8,13 @@ import (
 )
 
 type config struct {
-	reglasRaza      map[string]merp.EstructuraBasicaRaza
-	reglasProfesion map[string]merp.EstructuraBasicaProfesion
-	tablasBonifCar  merp.TablaBonifCar
-	tablasHistorial merp.TablaHistorial
-	tablaRaza       merp.TablaRaza
-	listaComandos   map[string]cliComando
+	reglasRaza         map[string]merp.EstructuraBasicaRaza
+	reglasProfesion    map[string]merp.EstructuraBasicaProfesion
+	tablasBonifCar     merp.TablaBonifCar
+	tablasHistorial    merp.TablaHistorial
+	tablaRaza          merp.TablaRaza
+	listaComandosRepl  map[string]cliComando
+	listaComandosNuevo map[string]cliComando
 }
 
 func main() {
@@ -26,7 +27,6 @@ func main() {
 	}
 	fmt.Println("Tablas, reglas y comandos cargados")
 	fmt.Println()
-
-	comandoAyuda(cfg, "help")
+	fmt.Println("Puedes usar el comando ayuda para ver la lista de comandos")
 	repl(cfg)
 }

@@ -31,7 +31,8 @@ func iniciador() (*config, error) {
 		return cfg, err
 	}
 
-	cfg.listaComandos = getComandos()
+	cfg.listaComandosRepl = getComandosRepl()
+	cfg.listaComandosNuevo = getComandosNuevo()
 	cfg.reglasRaza = rza
 	cfg.reglasProfesion = pfsn
 	cfg.tablasBonifCar = tbc
